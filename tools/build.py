@@ -81,9 +81,45 @@ PIX = {
 }
 PIX_AR = 'اسحب لليسار للحذف ولليمين للاحتفاظ. اعثر على الصور المتشابهة وأكبر مقاطع الفيديو. تبقى صورك على iPhone. (الصفحة بالإنجليزية)'
 
+# shown to visitors whose browser uses another language than the page
+HINT = {'en': 'This page is also in English', 'tr': 'Bu sayfanın Türkçesi de var', 'de': 'Diese Seite gibt es auch auf Deutsch', 'fr': 'Cette page existe aussi en français',
+        'es': 'Esta página también está en español', 'pt': 'Esta página também está em português', 'ja': 'このページは日本語でも読めます', 'ko': '이 페이지는 한국어로도 볼 수 있어요',
+        'zh': '本页面也有简体中文版', 'ar': 'هذه الصفحة متوفرة بالعربية أيضًا'}
+# Pixnora support: deleted by mistake, uploads, restore Pro, cancel, only some photos, refund, something else
+PIX_HELP = {
+ 'en': (('I deleted something by mistake', 'Open the Photos app and look in Recently Deleted. Items stay there for 30 days and can be recovered.'), ('Are my photos uploaded anywhere?', 'No. Everything happens on your iPhone.'), ('How do I get Pro back on a new phone?', 'Open Settings in the app and restore your purchases, signed in with the Apple Account you bought with.'), ('How do I cancel my subscription?', 'In iOS Settings, tap your name, then Subscriptions, then Pixnora. Pro stays active until the end of the paid period.'), ('The app shows only some of my photos', 'You may have given limited access. In iOS Settings, open Privacy & Security, then Photos, then Pixnora, and allow full access.')),
+ 'tr': (('Yanlışlıkla bir şey sildim', 'Fotoğraflar uygulamasında Son Silinenler’e bak. Silinenler orada 30 gün kalır ve geri alınabilir.'), ('Fotoğraflarım bir yere yükleniyor mu?', 'Hayır. Her şey iPhone’unda yapılır.'), ('Yeni telefonda Pro’yu nasıl geri alırım?', 'Uygulamada Ayarlar’ı aç ve satın alımları geri yükle. Satın aldığın Apple Hesabı ile giriş yapmış ol.'), ('Aboneliği nasıl iptal ederim?', 'iOS Ayarlar’da adına, Abonelikler’e, sonra Pixnora’ya dokun. Pro, ödenen dönemin sonuna kadar açık kalır.'), ('Uygulama fotoğraflarımın yalnızca bir kısmını gösteriyor', 'Sınırlı erişim vermiş olabilirsin. iOS Ayarlar’da Gizlilik ve Güvenlik, Fotoğraflar, Pixnora yolunu izle ve tam erişim ver.')),
+ 'de': (('Ich habe versehentlich etwas gelöscht', 'Schau in der Fotos-App unter „Zuletzt gelöscht“ nach. Dort bleiben Objekte 30 Tage und lassen sich wiederherstellen.'), ('Werden meine Fotos hochgeladen?', 'Nein. Alles passiert auf deinem iPhone.'), ('Wie bekomme ich Pro auf einem neuen iPhone zurück?', 'Öffne in der App die Einstellungen und stelle deine Käufe wieder her, angemeldet mit dem Apple Account vom Kauf.'), ('Wie kündige ich mein Abo?', 'Tippe in den iOS-Einstellungen auf deinen Namen, dann auf Abonnements und Pixnora. Pro bleibt bis zum Ende des bezahlten Zeitraums aktiv.'), ('Die App zeigt nur einen Teil meiner Fotos', 'Vielleicht hast du nur eingeschränkten Zugriff erlaubt. Öffne in den iOS-Einstellungen Datenschutz & Sicherheit, Fotos, Pixnora und erlaube vollen Zugriff.')),
+ 'fr': (('J’ai supprimé quelque chose par erreur', 'Dans l’app Photos, ouvrez Supprimés récemment. Les éléments y restent 30 jours et peuvent être récupérés.'), ('Mes photos sont-elles envoyées quelque part ?', 'Non. Tout se passe sur votre iPhone.'), ('Comment retrouver Pro sur un nouveau téléphone ?', 'Ouvrez les réglages de l’app et restaurez vos achats, avec le compte Apple utilisé pour l’achat.'), ('Comment résilier mon abonnement ?', 'Dans les réglages iOS, touchez votre nom, puis Abonnements, puis Pixnora. Pro reste actif jusqu’à la fin de la période payée.'), ('L’app n’affiche qu’une partie de mes photos', 'Vous avez peut-être donné un accès limité. Dans les réglages iOS, ouvrez Confidentialité et sécurité, Photos, Pixnora, puis autorisez l’accès complet.')),
+ 'es': (('Borré algo por error', 'En la app Fotos, abre Eliminado. Los elementos siguen ahí 30 días y se pueden recuperar.'), ('¿Se suben mis fotos a algún sitio?', 'No. Todo ocurre en tu iPhone.'), ('¿Cómo recupero Pro en un teléfono nuevo?', 'Abre los ajustes de la app y restaura tus compras con la cuenta de Apple con la que compraste.'), ('¿Cómo cancelo mi suscripción?', 'En los Ajustes de iOS, toca tu nombre, luego Suscripciones y Pixnora. Pro sigue activo hasta el final del periodo pagado.'), ('La app solo muestra algunas de mis fotos', 'Puede que hayas dado acceso limitado. En los Ajustes de iOS, abre Privacidad y seguridad, Fotos, Pixnora y permite el acceso total.')),
+ 'pt': (('Apaguei algo por engano', 'No app Fotos, abra Apagados. Os itens ficam lá por 30 dias e podem ser recuperados.'), ('Minhas fotos são enviadas para algum lugar?', 'Não. Tudo acontece no seu iPhone.'), ('Como recupero o Pro em um celular novo?', 'Abra os ajustes do app e restaure suas compras com a Conta Apple usada na compra.'), ('Como cancelo minha assinatura?', 'Nos Ajustes do iOS, toque no seu nome, depois em Assinaturas e Pixnora. O Pro continua ativo até o fim do período pago.'), ('O app mostra só parte das minhas fotos', 'Talvez você tenha dado acesso limitado. Nos Ajustes do iOS, abra Privacidade e Segurança, Fotos, Pixnora e permita o acesso total.')),
+ 'ja': (('間違えて削除してしまいました', '写真アプリの「最近削除した項目」を開いてください。30日間残り、元に戻せます。'), ('写真はどこかにアップロードされますか？', 'いいえ。すべてiPhoneの中で処理されます。'), ('新しいiPhoneでProを使うには？', 'アプリの設定を開き、購入時と同じApple Accountで購入を復元してください。'), ('サブスクリプションを解約するには？', 'iOSの設定で自分の名前、サブスクリプション、Pixnoraの順にタップします。Proは支払い済みの期間が終わるまで使えます。'), ('一部の写真しか表示されません', 'アクセスが制限されている可能性があります。iOSの設定でプライバシーとセキュリティ、写真、Pixnoraを開き、フルアクセスを許可してください。')),
+ 'ko': (('실수로 삭제했어요', '사진 앱의 최근 삭제된 항목을 확인하세요. 30일 동안 남아 있으며 복구할 수 있습니다.'), ('사진이 어딘가에 업로드되나요?', '아니요. 모든 작업은 iPhone 안에서 이루어집니다.'), ('새 휴대폰에서 Pro를 다시 쓰려면?', '앱의 설정을 열고 구매할 때 쓴 Apple 계정으로 구매 항목을 복원하세요.'), ('구독은 어떻게 취소하나요?', 'iOS 설정에서 내 이름, 구독, Pixnora를 차례로 탭하세요. Pro는 결제한 기간이 끝날 때까지 유지됩니다.'), ('사진이 일부만 보여요', '제한된 접근만 허용했을 수 있습니다. iOS 설정에서 개인정보 보호 및 보안, 사진, Pixnora를 열고 전체 접근을 허용하세요.')),
+ 'zh': (('我误删了照片', '打开“照片”应用中的“最近删除”。项目会保留 30 天，可以恢复。'), ('我的照片会被上传吗？', '不会。一切都在你的 iPhone 上进行。'), ('换新手机后如何恢复 Pro？', '打开应用内的设置，使用购买时的 Apple 账户恢复购买。'), ('如何取消订阅？', '在 iOS 设置中轻点你的姓名，再依次轻点“订阅”和 Pixnora。Pro 会保留到已付费周期结束。'), ('应用只显示了部分照片', '你可能只授予了有限访问权限。在 iOS 设置中依次打开“隐私与安全性”、“照片”、Pixnora，并允许完全访问。')),
+}
+
 APP = {'mini': ('6761134801', 'icon.png', 'GameApplication'), 'pounce': ('6824068813', 'icon-pounce.png', 'GameApplication'),
        'pixnora': ('6837404762', 'icon-pixnora.png', 'UtilitiesApplication')}
 BASE = {'home': '/', 'mini': '/games/tinygamer/', 'pounce': '/games/pounce/', 'pixnora': '/pixnora/'}
+
+
+GLOBE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg>'
+
+
+def hint(p, l):
+    """Offers the visitor's own language, but not after they moved here from another page of the site."""
+    d = json.dumps({x: [url(p, x), HINT[x]] for x in langs(p)}, ensure_ascii=False)
+    return f'''<script>
+(function () {{
+  var pages = {d}, own = "{l}";
+  if (document.referrer.indexOf(location.origin + "/") === 0) return;
+  var want = (navigator.languages || [navigator.language]).map(function (x) {{ return x.slice(0, 2).toLowerCase(); }}).find(function (x) {{ return pages[x]; }});
+  if (!want || want === own) return;
+  var a = document.createElement("a");
+  a.className = "hint"; a.href = pages[want][0]; a.lang = want; a.dir = want === "ar" ? "rtl" : "ltr"; a.textContent = pages[want][1];
+  document.body.prepend(a);
+}})();
+</script>'''
 
 
 def url(p, l):
@@ -111,6 +147,7 @@ def page(p, l, name, title, desc, main, foot=''):
             'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}}, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
         ld += f'<meta name="apple-itunes-app" content="app-id={app[0]}">\n'
     menu = ''.join(f'<li><a href="{url(p, x)}" lang="{LANGS[x][0]}" hreflang="{LANGS[x][0]}"' + (' aria-current="page"' if x == l else '') + f'>{LANGS[x][1]}</a></li>' for x in langs(p))
+    links = ''.join(f'<a href="{url(p, x)}" lang="{LANGS[x][0]}" hreflang="{LANGS[x][0]}"' + (' aria-current="page"' if x == l else '') + f'>{LANGS[x][1]}</a>' for x in langs(p))
     icon = f'<img src="/assets/{app[1]}" width="44" height="44" alt="">' if app else ''
     first = f'<a href="#apps">{U[l][0]}</a>' if p == 'home' else f'<a href="{url("home", l)}">{U[l][0]}</a>'
     html = f'''<!DOCTYPE html>
@@ -130,17 +167,18 @@ def page(p, l, name, title, desc, main, foot=''):
 <meta property="og:image" content="{SITE}/assets/og/{p}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 {ld}<link rel="icon" href="/assets/{app[1] if app else 'icon.png'}">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=2">
 </head>
 <body class="t-{p}">
 <header><div class="wrap">
   <a class="name" href="{url(p, l)}">{icon}{e(name)}</a>
-  <nav>{first}<a href="{'/pixnora/support/' if p == 'pixnora' else '#support'}">{U[l][1]}</a><details class="lang"><summary>{LANGS[l][1]}</summary><ul>{menu}</ul></details></nav>
+  <nav>{first}<a href="#support">{U[l][1]}</a><details class="lang"><summary>{GLOBE}{LANGS[l][1]}</summary><ul>{menu}</ul></details></nav>
 </div></header>
 <main>
 {main}
 </main>
-<footer><div class="wrap"><span>&copy; 2026 TinyGamer</span>{foot}</div></footer>
+<footer><div class="wrap"><span>&copy; 2026 TinyGamer</span>{foot}</div><div class="wrap langs">{links}</div></footer>
+{hint(p, l)}
 </body>
 </html>
 '''
@@ -255,7 +293,9 @@ def pixnora(l):
         hero(l, h1, d['desc'].split('\n\n')[1], shot(f'pixnora/{im}/swipe.jpg', 'Pixnora', size=(480, 1017), lazy=False), 'pixnora'),
         f'<section class="wrap block" style="padding-bottom:64px"><div class="facts two"><div><h2>{e(H[0])}</h2>{ul(s[0][1])}</div><div><h2>{e(H[1])}</h2>{ul(s[1][1])}</div></div></section>',
         f'<section class="band"><div class="wrap"><h2>{e(look)}</h2><div class="row" style="--n:4">{row}</div></div></section>',
-        f'<section class="wrap block"><div class="facts two"><div><h2>{e(H[2])}</h2><p class="lead">{e(s[2][1][0])}</p></div><div><h2>{e(H[3])}</h2><p class="lead">{e(s[3][1][0])}</p></div></div></section>']),
+        f'<section class="wrap block"><div class="facts two"><div><h2>{e(H[2])}</h2><p class="lead">{e(s[2][1][0])}</p></div><div><h2>{e(H[3])}</h2><p class="lead">{e(s[3][1][0])}</p></div></div></section>',
+        f'<section class="wrap block" id="support"><h2>{U[l][1]}</h2><div class="facts two">' + ''.join(f'<div><h3>{e(q)}</h3><p>{e(a)}</p></div>' for q, a in PIX_HELP[l])
+        + f'<div><h3>{e(HELP[l][2][0])}</h3><p>{e(HELP[l][2][1]).format(REFUND)}</p></div></div><p class="lead">{U[l][9].format(MAIL)}</p></section>']),
         footer(l, '/pixnora/privacy/' + ('tr.html' if l == 'tr' else ''), 'https://www.apple.com/legal/internet-services/itunes/dev/stdeula/'))
 
 

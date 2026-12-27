@@ -42,9 +42,14 @@ footer { border-top: 2px solid var(--line); padding: 26px 0 40px; font-size: 16p
 .name img { width: 44px; height: 44px; border-radius: 10px; }
 nav { align-items: center; }
 .lang { position: relative; }
-.lang summary { cursor: pointer; list-style: none; text-decoration: underline; }
+.lang summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 8px; padding: 6px 12px; background: #fff; border: 2px solid var(--ink); border-radius: 12px; font-weight: 900; white-space: nowrap; }
+.lang summary::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid currentColor; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
+.lang[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+.hint { display: block; padding: 12px 20px; background: var(--ink); color: #fff; text-align: center; font-weight: 900; text-underline-offset: 4px; }
+footer .langs { margin-top: 18px; }
+footer .langs [aria-current] { color: var(--ink); font-weight: 900; text-decoration: none; }
 .lang summary::-webkit-details-marker { display: none; }
-.lang ul { position: absolute; inset-inline-end: 0; top: 34px; z-index: 5; list-style: none; padding: 10px; width: 300px; display: grid; grid-template-columns: 1fr 1fr; background: #fff; border: 2px solid var(--ink); border-radius: 14px; }
+.lang ul { position: absolute; inset-inline-end: 0; top: 46px; z-index: 5; list-style: none; padding: 10px; width: 300px; display: grid; grid-template-columns: 1fr 1fr; background: #fff; border: 2px solid var(--ink); border-radius: 14px; }
 .lang li a { display: block; padding: 8px 10px; text-decoration: none; border-radius: 8px; }
 .lang li a:hover, .lang [aria-current] { background: var(--paper); }
 :focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
@@ -112,4 +117,7 @@ footer span { margin-inline-end: auto; }
 }
 @media (min-width: 761px) and (max-width: 960px) {
   .app { grid-template-rows: 460px; height: 460px; padding: 0 40px; }
+}
+@media (max-width: 360px) {
+  nav { flex-wrap: wrap; gap: 8px 14px; }
 }
