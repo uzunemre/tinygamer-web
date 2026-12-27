@@ -1,100 +1,46 @@
 <!DOCTYPE html>
+<!-- Made by tools/build.py: change the texts there, not here. -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="iPhone apps by TinyGamer: Mini Games, Pounce Cat Game and Pixnora Photo Cleaner.">
 <title>TinyGamer: iPhone apps</title>
-<link rel="icon" href="assets/icon.png">
-<style>
-@font-face { font-family: Nunito; font-weight: 600; src: url(assets/Nunito-600.ttf); font-display: swap; }
-@font-face { font-family: Nunito; font-weight: 900; src: url(assets/Nunito-900.ttf); font-display: swap; }
-:root { --paper: #F6F1E7; --ink: #1D1B22; --soft: #5F5A54; --line: #DDD5C5; }
-* { box-sizing: border-box; margin: 0; }
-body { font: 600 18px/1.55 Nunito, system-ui, sans-serif; background: var(--paper); color: var(--ink); }
-a { color: inherit; }
-h1, h2 { font-weight: 900; line-height: 1.1; text-wrap: balance; }
-.wrap { width: min(1080px, 100% - 40px); margin: 0 auto; }
-header .wrap { display: flex; align-items: center; justify-content: space-between; padding: 24px 0; }
-.name { font-weight: 900; font-size: 24px; text-decoration: none; }
-nav { display: flex; gap: 22px; }
-.intro { padding: 40px 0 52px; }
-h1 { font-size: clamp(42px, 6.4vw, 72px); max-width: 12em; }
-.intro p { margin-top: 20px; font-size: 20px; color: var(--soft); max-width: 32em; }
-.apps { list-style: none; padding: 0; display: grid; gap: 24px; }
-.app { position: relative; display: grid; grid-template-columns: 1fr 300px; grid-template-rows: 400px; gap: 40px; height: 400px; padding: 0 64px; border-radius: 28px; overflow: hidden; }
-.mini { background: #2F5D50; color: #F6F1E7; }
-.pounce { background: #F4A06A; color: #2A1F1A; }
-.pixnora { background: #FFDF4A; color: #1D1B22; }
-.about { align-self: center; }
-.icon { display: block; width: 72px; height: 72px; border-radius: 17px; margin-bottom: 18px; }
-h2 { font-size: clamp(30px, 4vw, 42px); }
-.about p { margin: 12px 0 20px; max-width: 26em; }
-.more { font-weight: 900; text-underline-offset: 4px; }
-.more::after { content: ""; position: absolute; inset: 0; border-radius: 28px; } /* the whole panel is the link */
-.more:focus-visible { outline: none; }
-.app:has(.more:focus-visible) { outline: 4px solid var(--ink); outline-offset: 4px; }
-.shot { display: block; width: 300px; height: auto; margin-top: 52px; border: 9px solid var(--ink); border-radius: 42px; transition: transform .25s ease; }
-.app:hover .shot { transform: translateY(-14px); }
-.contact { padding: 64px 0; }
-.contact p { margin-top: 12px; color: var(--soft); max-width: 34em; }
-footer { border-top: 2px solid var(--line); padding: 26px 0 40px; font-size: 16px; color: var(--soft); }
-@media (max-width: 760px) {
-  .intro { padding: 16px 0 36px; }
-  .app { grid-template-columns: 1fr; grid-template-rows: none; gap: 0; height: auto; padding: 32px 26px 0; }
-  .shot { width: min(240px, 100%); margin: 28px auto -190px; }
-}
-@media (prefers-reduced-motion: reduce) { .shot { transition: none; } }
-</style>
+<meta name="description" content="Games for you, games for your cat, and a faster way to clear out your photos. Pick one to see what it does.">
+<link rel="canonical" href="https://www.tinygamerai.com/">
+<link rel="alternate" hreflang="en" href="https://www.tinygamerai.com/">
+<link rel="alternate" hreflang="tr" href="https://www.tinygamerai.com/tr/">
+<link rel="alternate" hreflang="de" href="https://www.tinygamerai.com/de/">
+<link rel="alternate" hreflang="fr" href="https://www.tinygamerai.com/fr/">
+<link rel="alternate" hreflang="es" href="https://www.tinygamerai.com/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://www.tinygamerai.com/pt/">
+<link rel="alternate" hreflang="ja" href="https://www.tinygamerai.com/ja/">
+<link rel="alternate" hreflang="ko" href="https://www.tinygamerai.com/ko/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.tinygamerai.com/zh/">
+<link rel="alternate" hreflang="ar" href="https://www.tinygamerai.com/ar/">
+<link rel="alternate" hreflang="x-default" href="https://www.tinygamerai.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TinyGamer: iPhone apps">
+<meta property="og:description" content="Games for you, games for your cat, and a faster way to clear out your photos. Pick one to see what it does.">
+<meta property="og:url" content="https://www.tinygamerai.com/">
+<meta property="og:image" content="https://www.tinygamerai.com/assets/og/home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="t-home">
 <header><div class="wrap">
-  <a class="name" href="./">TinyGamer</a>
-  <nav><a href="#apps">Apps</a><a href="#support">Support</a></nav>
+  <a class="name" href="/">TinyGamer</a>
+  <nav><a href="#apps">Apps</a><a href="#support">Support</a><details class="lang"><summary>English</summary><ul><li><a href="/" lang="en" hreflang="en" aria-current="page">English</a></li><li><a href="/tr/" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="/de/" lang="de" hreflang="de">Deutsch</a></li><li><a href="/fr/" lang="fr" hreflang="fr">Français</a></li><li><a href="/es/" lang="es" hreflang="es">Español</a></li><li><a href="/pt/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="/ja/" lang="ja" hreflang="ja">日本語</a></li><li><a href="/ko/" lang="ko" hreflang="ko">한국어</a></li><li><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="/ar/" lang="ar" hreflang="ar">العربية</a></li></ul></details></nav>
 </div></header>
-
-<main class="wrap">
-<section class="intro">
-  <h1>Small apps for iPhone.</h1>
-  <p>Games for you, games for your cat, and a faster way to clear out your photos. Pick one to see what it does.</p>
-</section>
-
+<main>
+<div class="wrap"><section class="intro"><h1>Small apps for iPhone.</h1><p>Games for you, games for your cat, and a faster way to clear out your photos. Pick one to see what it does.</p></section>
 <ul class="apps" id="apps">
-  <li class="app mini">
-    <div class="about">
-      <img class="icon" src="assets/icon.png" alt="">
-      <h2>Mini Games</h2>
-      <p>43 games that work without internet: Solitaire, Sudoku, Mahjong, Checkers and more.</p>
-      <a class="more" href="games/tinygamer/">See Mini Games</a>
-    </div>
-    <img class="shot" src="assets/hub.jpg" width="520" height="1130" alt="Mini Games home screen">
-  </li>
-  <li class="app pounce">
-    <div class="about">
-      <img class="icon" src="assets/icon-pounce.png" alt="">
-      <h2>Pounce Cat Game</h2>
-      <p>Mice, fish, birds and bugs for your cat to hunt on the screen. For iPhone and iPad.</p>
-      <a class="more" href="games/pounce/">See Pounce</a>
-    </div>
-    <img class="shot" src="assets/pounce.jpg" width="520" height="1130" alt="Pounce game list">
-  </li>
-  <li class="app pixnora">
-    <div class="about">
-      <img class="icon" src="assets/icon-pixnora.png" alt="">
-      <h2>Pixnora: Photo Cleaner</h2>
-      <p>Swipe left to delete, right to keep. Find similar shots and your largest videos. Your photos stay on your iPhone.</p>
-      <a class="more" href="pixnora/">See Pixnora</a>
-    </div>
-    <img class="shot" src="assets/pixnora.jpg" width="520" height="1045" alt="Pixnora home screen">
-  </li>
+<li class="app mini"><div class="about"><img class="icon" src="/assets/icon.png" width="72" height="72" alt=""><h2>Mini Games</h2><p>43 offline games in one app, and all of them are free: Solitaire, Sudoku, Mahjong, Checkers and more. No Wi-Fi, no account.</p><a class="more" href="/games/tinygamer/">See Mini Games</a></div><img class="shot" src="/assets/shots/mini/en/hub.jpg" width="480" height="1043" alt="Mini Games" loading="lazy"></li>
+<li class="app pounce"><div class="about"><img class="icon" src="/assets/icon-pounce.png" width="72" height="72" alt=""><h2>Pounce Cat Game</h2><p>Turn your phone into a hunting ground for your cat: 20 games, 12 cat sounds, and no ads during play.</p><a class="more" href="/games/pounce/">See Pounce Cat Game</a></div><img class="shot" src="/assets/shots/pounce/en/home.jpg" width="480" height="1043" alt="Pounce Cat Game" loading="lazy"></li>
+<li class="app pixnora"><div class="about"><img class="icon" src="/assets/icon-pixnora.png" width="72" height="72" alt=""><h2>Pixnora: Photo Cleaner</h2><p>Swipe left to delete, right to keep. Find your largest videos and similar shots, and free up space in minutes. Everything stays on your iPhone.</p><a class="more" href="/pixnora/">See Pixnora</a></div><img class="shot" src="/assets/shots/pixnora/en/home.jpg" width="480" height="1017" alt="Pixnora: Photo Cleaner" loading="lazy"></li>
 </ul>
-
-<section class="contact" id="support">
-  <h2>Support</h2>
-  <p>Write to <a href="mailto:support@tinygamerai.com">support@tinygamerai.com</a> and tell us which app and which iPhone you use. Answers to common questions about Mini Games are <a href="games/tinygamer/#support">on its page</a>, and Pixnora has <a href="pixnora/support/">its own support page</a>.</p>
-</section>
+<section class="contact" id="support"><h2>Support</h2><p>Write to <a href="mailto:support@tinygamerai.com">support@tinygamerai.com</a> and tell us which app and which iPhone you use.</p></section></div>
 </main>
-
-<footer><div class="wrap">&copy; 2026 TinyGamer. The privacy policy and terms of each app are on its page.</div></footer>
+<footer><div class="wrap"><span>&copy; 2026 TinyGamer</span></div></footer>
 </body>
 </html>

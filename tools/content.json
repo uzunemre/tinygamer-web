@@ -1,0 +1,2735 @@
+{
+ "mini_games": {
+  "en": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "Block Bloom",
+    "tag": "Place blocks, clear lines"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "Sudoku",
+    "tag": "Four difficulties, endless grids"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "Solitaire",
+    "tag": "Classic Klondike, every deal winnable"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "Mahjong",
+    "tag": "Match free tiles, clear the table"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "Spice Shelf",
+    "tag": "Pour until every jar holds one spice"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "Pixel Snake",
+    "tag": "Eat, grow, don't bite yourself"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "Quick Reflex",
+    "tag": "Tap before the ring runs out"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "Bubble Pop",
+    "tag": "Pop them before they float away"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "Whack Attack",
+    "tag": "Bonk them as they pop up"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "Tap Master",
+    "tag": "Hit the tiles, never the gaps"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "Space Shooter",
+    "tag": "Blast the waves, grab power-ups"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "Galaxy Defender",
+    "tag": "Stop the invasion, wave by wave"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "Asteroid Blaster",
+    "tag": "Defend the station, split the rocks"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "Dash Runner",
+    "tag": "Jump, double-jump, collect coins"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "Lane Racer",
+    "tag": "Weave through traffic"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "Power Hop",
+    "tag": "Charge the perfect jump"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "Zig Zag",
+    "tag": "One tap to switch direction"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "Orbit Escape",
+    "tag": "Slip through the closing rings"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "Brick Breaker",
+    "tag": "Smash every brick"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "Ball Blast",
+    "tag": "Aim, fire, smash the numbers"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "Fruit Slash",
+    "tag": "Swipe to slice, dodge the bombs"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "Slither Arena",
+    "tag": "Eat, grow, outsmart the others"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "Tic Tac Toe",
+    "tag": "Outsmart the bot"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "Four Up",
+    "tag": "Drop discs, line up four"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "Gomoku",
+    "tag": "Five stones in a row"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "Reversi",
+    "tag": "Flip the board in your favour"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "Checkers",
+    "tag": "Jump, capture, crown your king"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "Dots & Boxes",
+    "tag": "Close the box, keep your turn"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "Hex",
+    "tag": "Bridge your sides first"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "Chain Reaction",
+    "tag": "Overload cells, capture everything"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "Naval Battle",
+    "tag": "Hunt down the hidden fleet"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "Slide, merge, reach the tile"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "Tile Merge",
+    "tag": "Tap groups, build big numbers"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "Number Match",
+    "tag": "Pairs that match or make 10"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "Slide 15",
+    "tag": "Put the tiles back in order"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "Memory Match",
+    "tag": "Find every pair"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "Minesweeper",
+    "tag": "Clear the field, flag the mines"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "Line Connect",
+    "tag": "Link the dots, fill the grid"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "Ice Slide",
+    "tag": "Slide until you hit a wall"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "Word Rescue",
+    "tag": "Guess the word, save the balloons"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "Word Search",
+    "tag": "Find the hidden words"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "Gem Match",
+    "tag": "Swap gems, match three"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "Drop Merge",
+    "tag": "Drop balls, merge the numbers"
+   }
+  ],
+  "tr": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "Block Bloom",
+    "tag": "Blokları yerleştir, satırları temizle"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "Sudoku",
+    "tag": "Dört zorluk, bitmeyen bulmacalar"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "Solitaire",
+    "tag": "Klasik Klondike, her dağıtım kazanılabilir"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "Mahjong",
+    "tag": "Boştaki taşları eşle, masayı temizle"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "Baharat Rafı",
+    "tag": "Her kavanozda tek baharat kalana dek dök"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "Piksel Yılan",
+    "tag": "Ye, büyü, kendini ısırma"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "Hızlı Refleks",
+    "tag": "Halka bitmeden dokun"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "Baloncuk Patlat",
+    "tag": "Uçup gitmeden patlat"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "Köstebek Avı",
+    "tag": "Çıktıkları anda vur"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "Dokunma Ustası",
+    "tag": "Karolara dokun, boşluklara asla"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "Uzay Savaşçısı",
+    "tag": "Dalgaları patlat, güçlendirmeleri topla"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "Galaksi Savunucusu",
+    "tag": "İstilayı dalga dalga durdur"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "Asteroit Avcısı",
+    "tag": "İstasyonu koru, kayaları böl"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "Koşucu",
+    "tag": "Zıpla, çift zıpla, coin topla"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "Şerit Yarışçısı",
+    "tag": "Trafiğin arasından geç"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "Güç Zıplaması",
+    "tag": "Mükemmel zıplamayı yükle"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "Zig Zag",
+    "tag": "Yön değiştirmek için tek dokunuş"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "Yörünge Kaçışı",
+    "tag": "Kapanan halkalardan sıyrıl"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "Tuğla Kırıcı",
+    "tag": "Tüm tuğlaları kır"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "Top Patlatma",
+    "tag": "Nişan al, ateşle, sayıları parçala"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "Meyve Kes",
+    "tag": "Kaydırarak kes, bombalardan kaç"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "Solucan Arenası",
+    "tag": "Ye, büyü, diğerlerini alt et"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "XOX",
+    "tag": "Botu alt et"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "Dörtlü",
+    "tag": "Pul at, dördünü diz"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "Gomoku",
+    "tag": "Beş taş yan yana"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "Reversi",
+    "tag": "Tahtayı kendi rengine çevir"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "Dama",
+    "tag": "Atla, ye, dama çık"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "Noktalar ve Kutular",
+    "tag": "Kutuyu kapat, sıra sende kalsın"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "Hex",
+    "tag": "Önce kendi kenarlarını bağla"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "Zincirleme Reaksiyon",
+    "tag": "Hücreleri doldur, her şeyi ele geçir"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "Amiral Battı",
+    "tag": "Gizli filoyu avla"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "Kaydır, birleştir, hedefe ulaş"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "Karo Birleştir",
+    "tag": "Gruplara dokun, büyük sayılar yap"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "Sayı Eşle",
+    "tag": "Eşit ya da toplamı 10 olan çiftler"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "15 Bulmacası",
+    "tag": "Karoları sıraya koy"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "Hafıza Kartları",
+    "tag": "Tüm çiftleri bul"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "Mayın Tarlası",
+    "tag": "Tarlayı temizle, mayınları işaretle"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "Çizgi Bağla",
+    "tag": "Noktaları bağla, ızgarayı doldur"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "Buz Kaydırağı",
+    "tag": "Duvara çarpana kadar kay"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "Kelime Kurtar",
+    "tag": "Kelimeyi bul, balonları kurtar"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "Kelime Avı",
+    "tag": "Gizli kelimeleri bul"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "Mücevher Eşle",
+    "tag": "Mücevherleri değiştir, üçünü eşle"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "Düşür Birleştir",
+    "tag": "Topları düşür, sayıları birleştir"
+   }
+  ],
+  "de": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "Block Bloom",
+    "tag": "Blöcke setzen, Reihen räumen"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "Sudoku",
+    "tag": "Vier Stufen, endlos viele Rätsel"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "Solitär",
+    "tag": "Klassisches Klondike, immer lösbar"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "Mahjong",
+    "tag": "Freie Steine paaren, Tisch abräumen"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "Gewürzregal",
+    "tag": "Gieße, bis jedes Glas ein Gewürz hat"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "Pixel-Schlange",
+    "tag": "Fressen, wachsen, dich nicht beißen"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "Schneller Reflex",
+    "tag": "Tippe, bevor der Ring abläuft"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "Blasen platzen",
+    "tag": "Bring sie zum Platzen, bevor sie wegfliegen"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "Hau-den-Maulwurf",
+    "tag": "Erwisch sie, wenn sie auftauchen"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "Tipp-Meister",
+    "tag": "Triff die Felder, nie die Lücken"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "Weltraum-Shooter",
+    "tag": "Wellen sprengen, Power-ups sammeln"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "Galaxie-Verteidiger",
+    "tag": "Stopp die Invasion, Welle für Welle"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "Asteroiden-Blaster",
+    "tag": "Verteidige die Station, spalte die Felsen"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "Sprint-Läufer",
+    "tag": "Springen, Doppelsprung, Münzen sammeln"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "Spur-Raser",
+    "tag": "Schlängle dich durch den Verkehr"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "Kraftsprung",
+    "tag": "Lade den perfekten Sprung"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "Zickzack",
+    "tag": "Ein Tipp wechselt die Richtung"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "Orbit-Flucht",
+    "tag": "Schlüpf durch die sich schließenden Ringe"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "Ziegelbrecher",
+    "tag": "Zerschlage jeden Ziegel"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "Ball-Blast",
+    "tag": "Zielen, feuern, Zahlen zertrümmern"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "Frucht-Schnitt",
+    "tag": "Wischen zum Schneiden, Bomben ausweichen"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "Schlängel-Arena",
+    "tag": "Fressen, wachsen, die anderen austricksen"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "Tic Tac Toe",
+    "tag": "Überliste den Bot"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "Vier gewinnt",
+    "tag": "Scheiben fallen lassen, vier verbinden"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "Gomoku",
+    "tag": "Fünf Steine in einer Reihe"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "Reversi",
+    "tag": "Dreh das Brett zu deinen Gunsten"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "Dame",
+    "tag": "Springen, schlagen, zur Dame werden"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "Käsekästchen",
+    "tag": "Schließ das Kästchen, bleib am Zug"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "Hex",
+    "tag": "Verbinde zuerst deine Seiten"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "Kettenreaktion",
+    "tag": "Zellen überladen, alles erobern"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "Seeschlacht",
+    "tag": "Jag die versteckte Flotte"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "Schieben, verschmelzen, Ziel erreichen"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "Feld-Fusion",
+    "tag": "Gruppen antippen, große Zahlen bauen"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "Zahlenpaare",
+    "tag": "Gleiche Paare oder Summe 10"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "Schiebe-15",
+    "tag": "Bring die Felder in Ordnung"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "Memory",
+    "tag": "Finde jedes Paar"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "Minesweeper",
+    "tag": "Räume das Feld, markiere die Minen"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "Linien verbinden",
+    "tag": "Verbinde die Punkte, füll das Gitter"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "Eisrutsche",
+    "tag": "Rutsch, bis du gegen eine Wand stößt"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "Wort-Rettung",
+    "tag": "Errate das Wort, rette die Ballons"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "Wortsuche",
+    "tag": "Finde die versteckten Wörter"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "Juwelen-Match",
+    "tag": "Juwelen tauschen, drei verbinden"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "Fall & Verschmelze",
+    "tag": "Kugeln fallen lassen, Zahlen verschmelzen"
+   }
+  ],
+  "fr": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "Block Bloom",
+    "tag": "Place des blocs, efface des lignes"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "Sudoku",
+    "tag": "Quatre niveaux, grilles sans fin"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "Solitaire",
+    "tag": "Klondike classique, toujours gagnable"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "Mahjong",
+    "tag": "Assemble les tuiles libres, vide la table"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "Étagère à épices",
+    "tag": "Verse jusqu'à une épice par bocal"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "Serpent pixel",
+    "tag": "Mange, grandis, ne te mords pas"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "Réflexe éclair",
+    "tag": "Touche avant la fin de l'anneau"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "Bulles à éclater",
+    "tag": "Éclate-les avant qu'elles s'envolent"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "Tape-taupe",
+    "tag": "Tape-les quand elles sortent"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "Maître du toucher",
+    "tag": "Touche les tuiles, jamais les trous"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "Tireur spatial",
+    "tag": "Détruis les vagues, prends les bonus"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "Défenseur galactique",
+    "tag": "Stoppe l'invasion, vague après vague"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "Blaster d'astéroïdes",
+    "tag": "Défends la station, brise les rochers"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "Course éclair",
+    "tag": "Saute, double saut, ramasse les pièces"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "Course de voies",
+    "tag": "Faufile-toi dans la circulation"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "Saut puissant",
+    "tag": "Charge le saut parfait"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "Zig Zag",
+    "tag": "Un toucher pour changer de direction"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "Évasion orbitale",
+    "tag": "Faufile-toi entre les anneaux qui se ferment"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "Casse-briques",
+    "tag": "Casse toutes les briques"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "Ball Blast",
+    "tag": "Vise, tire, détruis les nombres"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "Fruits tranchés",
+    "tag": "Balaie pour trancher, évite les bombes"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "Arène des vers",
+    "tag": "Mange, grandis, déjoue les autres"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "Morpion",
+    "tag": "Sois plus malin que le bot"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "Quatre en Haut",
+    "tag": "Lâche des jetons, aligne-en quatre"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "Gomoku",
+    "tag": "Cinq pierres alignées"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "Reversi",
+    "tag": "Retourne le plateau à ton avantage"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "Dames",
+    "tag": "Saute, capture, deviens dame"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "Pipopipette",
+    "tag": "Ferme la case, garde la main"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "Hex",
+    "tag": "Relie tes bords en premier"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "Réaction en chaîne",
+    "tag": "Surcharge les cases, capture tout"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "Bataille navale",
+    "tag": "Traque la flotte cachée"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "Glisse, fusionne, atteins la tuile"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "Fusion de tuiles",
+    "tag": "Touche des groupes, crée de grands nombres"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "Paires de nombres",
+    "tag": "Paires égales ou qui font 10"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "Taquin 15",
+    "tag": "Remets les tuiles dans l'ordre"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "Memory",
+    "tag": "Trouve chaque paire"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "Démineur",
+    "tag": "Dégage le terrain, marque les mines"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "Relie les lignes",
+    "tag": "Relie les points, remplis la grille"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "Glissade sur glace",
+    "tag": "Glisse jusqu'à heurter un mur"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "Sauve-mot",
+    "tag": "Devine le mot, sauve les ballons"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "Mots mêlés",
+    "tag": "Trouve les mots cachés"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "Joyaux",
+    "tag": "Échange les joyaux, aligne-en trois"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "Lâche & Fusionne",
+    "tag": "Lâche des boules, fusionne les nombres"
+   }
+  ],
+  "es": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "Block Bloom",
+    "tag": "Coloca bloques, limpia líneas"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "Sudoku",
+    "tag": "Cuatro niveles, sudokus sin fin"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "Solitario",
+    "tag": "Klondike clásico, siempre ganable"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "Mahjong",
+    "tag": "Une fichas libres, despeja la mesa"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "Especiero",
+    "tag": "Vierte hasta dejar una especia por frasco"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "Serpiente píxel",
+    "tag": "Come, crece, no te muerdas"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "Reflejos rápidos",
+    "tag": "Toca antes de que se acabe el anillo"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "Revienta burbujas",
+    "tag": "Reviéntalas antes de que se escapen"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "Golpea al topo",
+    "tag": "Golpéalos cuando asomen"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "Maestro del toque",
+    "tag": "Toca las fichas, nunca los huecos"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "Tirador espacial",
+    "tag": "Destruye oleadas, recoge mejoras"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "Defensor galáctico",
+    "tag": "Detén la invasión, oleada a oleada"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "Destructor de asteroides",
+    "tag": "Defiende la estación, parte las rocas"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "Corredor veloz",
+    "tag": "Salta, doble salto, recoge monedas"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "Carrera de carriles",
+    "tag": "Esquiva el tráfico"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "Salto potente",
+    "tag": "Carga el salto perfecto"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "Zigzag",
+    "tag": "Un toque para cambiar de dirección"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "Escape orbital",
+    "tag": "Cuélate por los anillos que se cierran"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "Rompeladrillos",
+    "tag": "Rompe todos los ladrillos"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "Bola explosiva",
+    "tag": "Apunta, dispara, rompe los números"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "Corta frutas",
+    "tag": "Desliza para cortar, esquiva las bombas"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "Arena de gusanos",
+    "tag": "Come, crece, supera a los demás"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "Tres en raya",
+    "tag": "Supera al bot"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "Cuatro Arriba",
+    "tag": "Suelta fichas, alinea cuatro"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "Gomoku",
+    "tag": "Cinco piedras en línea"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "Reversi",
+    "tag": "Voltea el tablero a tu favor"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "Damas",
+    "tag": "Salta, captura, corona a tu dama"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "Puntos y cajas",
+    "tag": "Cierra la caja, conserva el turno"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "Hex",
+    "tag": "Une tus lados primero"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "Reacción en cadena",
+    "tag": "Sobrecarga celdas, conquístalo todo"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "Batalla naval",
+    "tag": "Caza la flota oculta"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "Desliza, fusiona, alcanza la ficha"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "Fusión de fichas",
+    "tag": "Toca grupos, crea números grandes"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "Parejas de números",
+    "tag": "Parejas iguales o que suman 10"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "Desliza 15",
+    "tag": "Ordena las fichas"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "Memoria",
+    "tag": "Encuentra cada pareja"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "Buscaminas",
+    "tag": "Despeja el campo, marca las minas"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "Une las líneas",
+    "tag": "Une los puntos, llena la cuadrícula"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "Deslizamiento helado",
+    "tag": "Desliza hasta chocar con una pared"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "Rescate de palabras",
+    "tag": "Adivina la palabra, salva los globos"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "Sopa de letras",
+    "tag": "Encuentra las palabras ocultas"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "Combina gemas",
+    "tag": "Intercambia gemas, junta tres"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "Suelta y fusiona",
+    "tag": "Suelta bolas, fusiona los números"
+   }
+  ],
+  "pt": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "Block Bloom",
+    "tag": "Encaixe blocos, limpe linhas"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "Sudoku",
+    "tag": "Quatro níveis, sudokus sem fim"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "Paciência",
+    "tag": "Klondike clássico, sempre dá para vencer"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "Mahjong",
+    "tag": "Combine peças livres, limpe a mesa"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "Prateleira de Temperos",
+    "tag": "Despeje até ter um tempero por pote"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "Cobrinha pixel",
+    "tag": "Coma, cresça, não se morda"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "Reflexo rápido",
+    "tag": "Toque antes que o anel acabe"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "Estoura bolhas",
+    "tag": "Estoure-as antes que voem"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "Acerte a toupeira",
+    "tag": "Acerte quando aparecerem"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "Mestre do toque",
+    "tag": "Acerte as peças, nunca os vãos"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "Atirador espacial",
+    "tag": "Destrua as ondas, pegue os bônus"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "Defensor da galáxia",
+    "tag": "Pare a invasão, onda por onda"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "Destruidor de asteroides",
+    "tag": "Defenda a estação, parta as rochas"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "Corredor veloz",
+    "tag": "Pule, pulo duplo, junte moedas"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "Corrida de faixas",
+    "tag": "Desvie do trânsito"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "Pulo potente",
+    "tag": "Carregue o pulo perfeito"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "Zigue-zague",
+    "tag": "Um toque muda a direção"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "Fuga orbital",
+    "tag": "Escape pelos anéis que se fecham"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "Quebra-tijolos",
+    "tag": "Quebre todos os tijolos"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "Ball Blast",
+    "tag": "Mire, atire, destrua os números"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "Corte de frutas",
+    "tag": "Deslize para cortar, desvie das bombas"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "Arena das minhocas",
+    "tag": "Coma, cresça, supere os outros"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "Jogo da velha",
+    "tag": "Seja mais esperto que o bot"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "Quatro em Cima",
+    "tag": "Solte fichas, alinhe quatro"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "Gomoku",
+    "tag": "Cinco pedras em linha"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "Reversi",
+    "tag": "Vire o tabuleiro a seu favor"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "Damas",
+    "tag": "Pule, capture, vire dama"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "Pontinhos",
+    "tag": "Feche a caixa, mantenha a vez"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "Hex",
+    "tag": "Ligue seus lados primeiro"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "Reação em cadeia",
+    "tag": "Sobrecarregue casas, conquiste tudo"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "Batalha naval",
+    "tag": "Cace a frota escondida"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "Deslize, junte, alcance a peça"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "Junta Peças",
+    "tag": "Toque em grupos, crie números grandes"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "Pares de números",
+    "tag": "Pares iguais ou que somam 10"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "Quebra-cabeça 15",
+    "tag": "Coloque as peças em ordem"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "Jogo da memória",
+    "tag": "Encontre todos os pares"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "Campo minado",
+    "tag": "Limpe o campo, marque as minas"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "Ligue as linhas",
+    "tag": "Ligue os pontos, preencha a grade"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "Deslize no gelo",
+    "tag": "Deslize até bater numa parede"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "Resgate de palavras",
+    "tag": "Adivinhe a palavra, salve os balões"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "Caça-palavras",
+    "tag": "Encontre as palavras escondidas"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "Combine joias",
+    "tag": "Troque joias, junte três"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "Solte e Junte",
+    "tag": "Solte bolas, junte os números"
+   }
+  ],
+  "ja": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "ブロックブルーム",
+    "tag": "ブロックを置いて列を消そう"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "数独",
+    "tag": "4つの難易度、問題は無限"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "ソリティア",
+    "tag": "定番クロンダイク、必ず解ける"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "麻雀ソリティア",
+    "tag": "同じ牌を取って片づけよう"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "スパイスの棚",
+    "tag": "1ビン1種になるまで注ごう"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "ピクセルスネーク",
+    "tag": "食べて育とう、自分をかまないで"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "クイックリフレックス",
+    "tag": "リングが消える前にタップ"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "バブルポップ",
+    "tag": "飛んでいく前に割ろう"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "もぐらたたき",
+    "tag": "出てきたところをたたこう"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "タップマスター",
+    "tag": "タイルだけをタップ、すき間はNG"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "スペースシューター",
+    "tag": "敵の波を撃破、アイテムを取ろう"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "ギャラクシーディフェンダー",
+    "tag": "侵略をウェーブごとに阻止"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "アステロイドブラスター",
+    "tag": "基地を守り、岩をくだけ"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "ダッシュランナー",
+    "tag": "ジャンプ、二段ジャンプ、コイン集め"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "レーンレーサー",
+    "tag": "車の間をすり抜けよう"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "パワーホップ",
+    "tag": "完ぺきなジャンプをためよう"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "ジグザグ",
+    "tag": "ワンタップで方向転換"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "オービットエスケープ",
+    "tag": "閉じていくリングをすり抜けろ"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "ブロック崩し",
+    "tag": "ブロックを全部こわそう"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "ボールブラスト",
+    "tag": "ねらって撃って、数字をくだけ"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "フルーツスラッシュ",
+    "tag": "スワイプで切って、爆弾をよけよう"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "スリザーアリーナ",
+    "tag": "食べて育って、ライバルを出し抜こう"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "三目並べ",
+    "tag": "ボットを出し抜こう"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "フォーアップ",
+    "tag": "コマを落として4つ並べよう"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "五目並べ",
+    "tag": "石を5つ並べよう"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "リバーシ",
+    "tag": "盤面を自分の色に"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "チェッカー",
+    "tag": "跳んで取って、キングになろう"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "ドット＆ボックス",
+    "tag": "箱を閉じて手番キープ"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "ヘックス",
+    "tag": "先に自分の辺をつなげ"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "チェーンリアクション",
+    "tag": "マスをあふれさせて全部奪え"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "海戦ゲーム",
+    "tag": "隠れた艦隊を探し出せ"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "スライドして合体、目標のタイルへ"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "タイルマージ",
+    "tag": "グループをタップして大きな数字に"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "ナンバーマッチ",
+    "tag": "同じ数字か合計10のペア"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "15パズル",
+    "tag": "タイルを順番に並べよう"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "神経衰弱",
+    "tag": "すべてのペアを見つけよう"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "マインスイーパー",
+    "tag": "地雷を避けて、旗を立てよう"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "ラインコネクト",
+    "tag": "点をつないで、マスを埋めよう"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "アイススライド",
+    "tag": "壁にぶつかるまで滑る"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "ワードレスキュー",
+    "tag": "単語を当てて風船を守ろう"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "ワードサーチ",
+    "tag": "かくれた単語を探そう"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "ジェムマッチ",
+    "tag": "ジェムを入れ替えて3つそろえよう"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "ドロップマージ",
+    "tag": "ボールを落として数字を合体"
+   }
+  ],
+  "ko": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "블록 블룸",
+    "tag": "블록을 놓고 줄을 지우자"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "스도쿠",
+    "tag": "네 가지 난이도, 끝없는 문제"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "솔리테어",
+    "tag": "클래식 클론다이크, 모두 풀 수 있음"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "마작",
+    "tag": "열린 패를 맞춰 테이블을 비우세요"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "향신료 선반",
+    "tag": "병마다 한 가지만 남도록 부으세요"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "픽셀 스네이크",
+    "tag": "먹고 자라고, 자기 몸은 물지 말기"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "순발력 테스트",
+    "tag": "링이 사라지기 전에 탭"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "버블 팝",
+    "tag": "날아가기 전에 터뜨리자"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "두더지 잡기",
+    "tag": "튀어나올 때 때리자"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "탭 마스터",
+    "tag": "타일만 누르고 빈칸은 금지"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "스페이스 슈터",
+    "tag": "적을 쓸어버리고 아이템을 모으자"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "갤럭시 디펜더",
+    "tag": "웨이브마다 침략을 막자"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "소행성 블래스터",
+    "tag": "기지를 지키고 바위를 부수자"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "대시 러너",
+    "tag": "점프, 더블 점프, 코인 모으기"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "레인 레이서",
+    "tag": "차 사이를 누비자"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "파워 점프",
+    "tag": "완벽한 점프를 충전하자"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "지그재그",
+    "tag": "한 번 탭으로 방향 전환"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "궤도 탈출",
+    "tag": "닫히는 링 사이로 빠져나가자"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "벽돌 깨기",
+    "tag": "벽돌을 모두 깨자"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "볼 블래스트",
+    "tag": "조준하고 쏴서 숫자를 부수자"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "과일 베기",
+    "tag": "스와이프로 자르고 폭탄은 피하자"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "지렁이 아레나",
+    "tag": "먹고 자라서 상대를 이기자"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "틱택토",
+    "tag": "봇을 이겨라"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "포 업",
+    "tag": "말을 떨어뜨려 넷을 잇자"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "오목",
+    "tag": "돌 다섯 개를 나란히"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "리버시",
+    "tag": "판을 내 색으로 뒤집자"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "체커",
+    "tag": "뛰어넘고, 잡고, 킹이 되자"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "점과 상자",
+    "tag": "상자를 닫고 차례를 지키자"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "헥스",
+    "tag": "내 변을 먼저 이어라"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "연쇄 반응",
+    "tag": "칸을 가득 채워 모두 차지하자"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "해전",
+    "tag": "숨은 함대를 찾아내자"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "밀고 합쳐서 목표 타일까지"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "타일 머지",
+    "tag": "묶음을 탭해 큰 숫자를"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "숫자 짝 맞추기",
+    "tag": "같은 수나 합이 10인 짝"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "15 퍼즐",
+    "tag": "타일을 순서대로 맞추자"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "카드 짝 맞추기",
+    "tag": "모든 짝을 찾으세요"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "지뢰 찾기",
+    "tag": "지뢰를 피해 깃발을 꽂자"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "선 잇기",
+    "tag": "점을 잇고 칸을 채우자"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "얼음 미끄럼",
+    "tag": "벽에 부딪힐 때까지 미끄러지자"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "단어 구조대",
+    "tag": "단어를 맞혀 풍선을 지키자"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "단어 찾기",
+    "tag": "숨은 단어를 찾으세요"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "보석 맞추기",
+    "tag": "보석을 바꿔 셋을 맞추자"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "드롭 머지",
+    "tag": "공을 떨어뜨려 숫자를 합치자"
+   }
+  ],
+  "zh": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "方块绽放",
+    "tag": "放置方块，消除整行"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "数独",
+    "tag": "四种难度，题目无限"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "纸牌接龙",
+    "tag": "经典克朗代克，局局可解"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "麻将连连看",
+    "tag": "配对可取的牌，清空牌桌"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "香料架",
+    "tag": "倒到每罐只剩一种香料"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "像素贪吃蛇",
+    "tag": "吃、长大、别咬到自己"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "极速反应",
+    "tag": "在圆环消失前点击"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "戳泡泡",
+    "tag": "在飞走前戳破它们"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "打地鼠",
+    "tag": "冒头就打"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "点击大师",
+    "tag": "只点方块，别点空隙"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "太空射击",
+    "tag": "击溃敌潮，收集道具"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "银河守卫",
+    "tag": "一波一波阻止入侵"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "陨石爆破",
+    "tag": "守护空间站，击碎岩石"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "冲刺跑者",
+    "tag": "跳跃、二段跳、收集金币"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "车道赛车",
+    "tag": "在车流中穿梭"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "蓄力跳",
+    "tag": "蓄满完美一跳"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "之字路",
+    "tag": "点一下改变方向"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "轨道逃脱",
+    "tag": "穿过正在闭合的圆环"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "打砖块",
+    "tag": "打碎所有砖块"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "弹球爆破",
+    "tag": "瞄准、发射、击碎数字"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "切水果",
+    "tag": "滑动切开，躲开炸弹"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "贪吃虫竞技场",
+    "tag": "吃、长大、智胜对手"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "井字棋",
+    "tag": "智胜机器人"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "四子棋",
+    "tag": "投下棋子，连成四个"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "五子棋",
+    "tag": "五子连珠"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "黑白棋",
+    "tag": "把棋盘翻成你的颜色"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "跳棋",
+    "tag": "跳跃、吃子、升为王"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "点格棋",
+    "tag": "封住格子，继续你的回合"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "六角棋",
+    "tag": "先把你的两边连起来"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "连锁反应",
+    "tag": "让格子过载，占领一切"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "海战",
+    "tag": "搜寻隐藏的舰队"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "滑动合并，达成目标方块"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "方块合成",
+    "tag": "点击方块组，合成大数字"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "数字配对",
+    "tag": "相同或相加为 10 的配对"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "数字华容道",
+    "tag": "把方块按顺序排好"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "记忆翻牌",
+    "tag": "找出所有配对"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "扫雷",
+    "tag": "清理雷区，标记地雷"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "连线",
+    "tag": "连接圆点，填满网格"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "冰面滑行",
+    "tag": "一直滑到撞墙为止"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "单词救援",
+    "tag": "猜出单词，保住气球"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "单词搜索",
+    "tag": "找出隐藏的单词"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "宝石消除",
+    "tag": "交换宝石，三个相连"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "落球合成",
+    "tag": "投下小球，合成数字"
+   }
+  ],
+  "ar": [
+   {
+    "id": "block-puzzle",
+    "cat": "puzzle",
+    "title": "بلوك بلوم",
+    "tag": "ضع الكتل وامسح الصفوف"
+   },
+   {
+    "id": "sudoku",
+    "cat": "puzzle",
+    "title": "سودوكو",
+    "tag": "أربعة مستويات وألغاز لا تنتهي"
+   },
+   {
+    "id": "solitaire",
+    "cat": "puzzle",
+    "title": "سوليتير",
+    "tag": "كلوندايك الكلاسيكية، وكل توزيع قابل للفوز"
+   },
+   {
+    "id": "mahjong",
+    "cat": "puzzle",
+    "title": "ماهجونغ",
+    "tag": "طابق القطع الحرة وأخلِ الطاولة"
+   },
+   {
+    "id": "spice-shelf",
+    "cat": "puzzle",
+    "title": "رف التوابل",
+    "tag": "اسكب حتى يبقى نوع واحد في كل مرطبان"
+   },
+   {
+    "id": "pixel-snake",
+    "cat": "arcade",
+    "title": "ثعبان البكسل",
+    "tag": "كُل، اكبر، ولا تعضّ نفسك"
+   },
+   {
+    "id": "quick-reflex",
+    "cat": "arcade",
+    "title": "رد الفعل السريع",
+    "tag": "انقر قبل أن تنتهي الحلقة"
+   },
+   {
+    "id": "fast-tap",
+    "cat": "arcade",
+    "title": "فرقعة الفقاعات",
+    "tag": "افقعها قبل أن تطير"
+   },
+   {
+    "id": "speed-click",
+    "cat": "arcade",
+    "title": "اضرب الخلد",
+    "tag": "اضربها حين تظهر"
+   },
+   {
+    "id": "tap-master",
+    "cat": "arcade",
+    "title": "سيد النقر",
+    "tag": "انقر المربعات لا الفراغات"
+   },
+   {
+    "id": "space-shooter",
+    "cat": "arcade",
+    "title": "مطلق النار الفضائي",
+    "tag": "فجّر الموجات واجمع المعززات"
+   },
+   {
+    "id": "galaxy-defender",
+    "cat": "arcade",
+    "title": "حارس المجرة",
+    "tag": "أوقف الغزو موجة تلو موجة"
+   },
+   {
+    "id": "asteroid-blaster",
+    "cat": "arcade",
+    "title": "مدمّر الكويكبات",
+    "tag": "احمِ المحطة وفتّت الصخور"
+   },
+   {
+    "id": "endless-runner",
+    "cat": "arcade",
+    "title": "العدّاء السريع",
+    "tag": "اقفز، قفزة مزدوجة، اجمع العملات"
+   },
+   {
+    "id": "lane-runner",
+    "cat": "arcade",
+    "title": "سباق المسارات",
+    "tag": "تنقّل بين السيارات"
+   },
+   {
+    "id": "one-tap-jump",
+    "cat": "arcade",
+    "title": "القفزة القوية",
+    "tag": "اشحن القفزة المثالية"
+   },
+   {
+    "id": "zig-zag-path",
+    "cat": "arcade",
+    "title": "متعرّج",
+    "tag": "نقرة واحدة لتغيير الاتجاه"
+   },
+   {
+    "id": "circle-jump",
+    "cat": "arcade",
+    "title": "الهروب المداري",
+    "tag": "انسلّ عبر الحلقات المنغلقة"
+   },
+   {
+    "id": "ball-bounce",
+    "cat": "arcade",
+    "title": "محطم الطوب",
+    "tag": "حطّم كل طوبة"
+   },
+   {
+    "id": "falling-balls",
+    "cat": "arcade",
+    "title": "انفجار الكرات",
+    "tag": "صوّب، أطلق، حطّم الأرقام"
+   },
+   {
+    "id": "fruit-slasher",
+    "cat": "arcade",
+    "title": "تقطيع الفواكه",
+    "tag": "اسحب للتقطيع وتفادَ القنابل"
+   },
+   {
+    "id": "slither",
+    "cat": "arcade",
+    "title": "ساحة الديدان",
+    "tag": "كُل، اكبر، وتفوّق على الآخرين"
+   },
+   {
+    "id": "tic-tac-toe",
+    "cat": "board",
+    "title": "إكس أو",
+    "tag": "تغلّب على الروبوت"
+   },
+   {
+    "id": "connect-four",
+    "cat": "board",
+    "title": "أربعة للأعلى",
+    "tag": "أسقط الأقراص وصفّ أربعة"
+   },
+   {
+    "id": "gomoku",
+    "cat": "board",
+    "title": "غوموكو",
+    "tag": "خمسة أحجار في صف"
+   },
+   {
+    "id": "reversi",
+    "cat": "board",
+    "title": "ريفرسي",
+    "tag": "اقلب اللوحة لصالحك"
+   },
+   {
+    "id": "checkers",
+    "cat": "board",
+    "title": "الداما",
+    "tag": "اقفز، كُل، وتوّج ملكك"
+   },
+   {
+    "id": "dots-and-boxes",
+    "cat": "board",
+    "title": "النقاط والصناديق",
+    "tag": "أغلق الصندوق واحتفظ بدورك"
+   },
+   {
+    "id": "hex-grid",
+    "cat": "board",
+    "title": "هيكس",
+    "tag": "اربط جانبيك أولًا"
+   },
+   {
+    "id": "chain-reaction",
+    "cat": "board",
+    "title": "تفاعل متسلسل",
+    "tag": "املأ الخلايا واستولِ على كل شيء"
+   },
+   {
+    "id": "naval-battle",
+    "cat": "board",
+    "title": "المعركة البحرية",
+    "tag": "طارد الأسطول المخفي"
+   },
+   {
+    "id": "2048",
+    "cat": "puzzle",
+    "title": "2048",
+    "tag": "حرّك وادمج واوصل إلى المربع"
+   },
+   {
+    "id": "tile-merge",
+    "cat": "puzzle",
+    "title": "دمج المربعات",
+    "tag": "انقر المجموعات واصنع أرقامًا كبيرة"
+   },
+   {
+    "id": "number-match",
+    "cat": "puzzle",
+    "title": "مطابقة الأرقام",
+    "tag": "أزواج متساوية أو مجموعها 10"
+   },
+   {
+    "id": "fifteen-puzzle",
+    "cat": "puzzle",
+    "title": "لغز 15",
+    "tag": "أعد ترتيب المربعات"
+   },
+   {
+    "id": "memory-match",
+    "cat": "puzzle",
+    "title": "لعبة الذاكرة",
+    "tag": "اعثر على كل زوج"
+   },
+   {
+    "id": "minesweeper-classic",
+    "cat": "puzzle",
+    "title": "كاسحة الألغام",
+    "tag": "نظّف الحقل وعلّم الألغام"
+   },
+   {
+    "id": "line-connect",
+    "cat": "puzzle",
+    "title": "وصل الخطوط",
+    "tag": "صِل النقاط واملأ الشبكة"
+   },
+   {
+    "id": "path-finder",
+    "cat": "puzzle",
+    "title": "انزلاق الجليد",
+    "tag": "انزلق حتى تصطدم بجدار"
+   },
+   {
+    "id": "hangman",
+    "cat": "word",
+    "title": "إنقاذ الكلمة",
+    "tag": "خمّن الكلمة وأنقذ البالونات"
+   },
+   {
+    "id": "word-search",
+    "cat": "word",
+    "title": "البحث عن الكلمات",
+    "tag": "اعثر على الكلمات المخفية"
+   },
+   {
+    "id": "color-match",
+    "cat": "puzzle",
+    "title": "مطابقة الجواهر",
+    "tag": "بدّل الجواهر وطابق ثلاثة"
+   },
+   {
+    "id": "number-merge",
+    "cat": "puzzle",
+    "title": "إسقاط ودمج",
+    "tag": "أسقط الكرات وادمج الأرقام"
+   }
+  ]
+ },
+ "mini": {
+  "en": {
+   "promo": "43 offline games in one app, and all of them are free: Solitaire, Sudoku, Mahjong, Checkers and more. No Wi-Fi, no account.",
+   "desc": "No signal on the train, the bus or the plane? Mini Games has 43 games that work without internet.\n\nALL GAMES ARE FREE\nEvery game is open from the start. The app shows ads. If you prefer to play without them, Premium removes ads with a one-time purchase. No subscription.\n\nWHAT'S INSIDE\nCards and puzzles – Solitaire, Sudoku, Mahjong, 2048, Minesweeper, Block Bloom, Spice Shelf\nBoard games against the bot – Checkers, Reversi, Gomoku, Four Up, Tic Tac Toe\nWord games – Word Search, Word Rescue\nQuick arcade – Snake, Space Shooter, Fruit Slash, Brick Breaker\n\nTODAY'S BOX\nThree puzzles a day, the same for everyone. Finish all three to earn the bonus and keep your streak going.\n\nPLENTY TO PLAY\n500 levels in Spice Shelf, 200 in Mahjong and 150 in Block Bloom.\n\nNO ACCOUNT, NO WI-FI\nOpen the app and play. Your progress stays on your phone."
+  },
+  "tr": {
+   "promo": "Tek uygulamada 43 çevrimdışı oyun ve hepsi ücretsiz: Solitaire, Sudoku, Mahjong, Dama ve daha fazlası. İnternet ve hesap gerekmez.",
+   "desc": "Trende, otobüste ya da uçakta çekmiyor mu? Mini Oyunlar'da internetsiz çalışan 43 oyun var.\n\nBÜTÜN OYUNLAR ÜCRETSİZ\nHer oyun baştan açık. Uygulamada reklam var. Reklamsız oynamak istersen Premium, tek seferlik ödemeyle reklamları kaldırır. Abonelik yok.\n\nNELER VAR\nKart ve bulmaca – Solitaire, Sudoku, Mahjong, 2048, Mayın Tarlası, Block Bloom, Baharat Rafı\nBota karşı masa oyunları – Dama, Reversi, Gomoku, Dörtlü, XOX\nKelime oyunları – Kelime Avı, Kelime Kurtar\nHızlı arcade – Yılan, Uzay Savaşçısı, Meyve Kes, Tuğla Kırma\n\nGÜNÜN KUTUSU\nHer gün üç bulmaca, herkese aynısı. Üçünü de bitir, bonusu al, serini sürdür.\n\nBOL BÖLÜM\nBaharat Rafı'nda 500, Mahjong'da 200, Block Bloom'da 150 bölüm.\n\nHESAP YOK, WI-FI YOK\nUygulamayı aç ve oyna. İlerlemen telefonunda kalır."
+  },
+  "de": {
+   "promo": "43 Offline-Spiele in einer App, und alle sind kostenlos: Solitär, Sudoku, Mahjong, Dame und mehr. Kein WLAN, kein Konto.",
+   "desc": "Kein Empfang im Zug, im Bus oder im Flugzeug? Minispiele bringt 43 Spiele mit, die ohne Internet laufen.\n\nALLE SPIELE SIND KOSTENLOS\nJedes Spiel ist von Anfang an offen. Die App zeigt Werbung. Wer lieber ohne spielt, entfernt sie mit Premium durch einen einmaligen Kauf. Kein Abo.\n\nDAS IST DRIN\nKarten und Rätsel – Solitär, Sudoku, Mahjong, 2048, Minesweeper, Block Bloom, Gewürzregal\nBrettspiele gegen den Bot – Dame, Reversi, Gomoku, Tic Tac Toe\nWortspiele – Wortsuche, Wort-Rettung\nSchnelle Arcade-Spiele – Schlange, Weltraum-Shooter, Frucht-Schnitt\n\nBOX DES TAGES\nDrei Rätsel am Tag, für alle dieselben. Löse alle drei, hol dir den Bonus und halte deine Serie.\n\nVIEL ZU SPIELEN\n500 Level im Gewürzregal, 200 in Mahjong und 150 in Block Bloom.\n\nKEIN KONTO, KEIN WLAN\nApp öffnen und losspielen. Dein Fortschritt bleibt auf deinem iPhone."
+  },
+  "fr": {
+   "promo": "43 jeux hors ligne dans une seule app, et tous sont gratuits : Solitaire, Sudoku, Mahjong, Dames et plus. Sans Wi-Fi ni compte.",
+   "desc": "Pas de réseau dans le train, le bus ou l'avion ? Mini Jeux réunit 43 jeux qui fonctionnent sans internet.\n\nTOUS LES JEUX SONT GRATUITS\nChaque jeu est ouvert dès le départ. L'app affiche des publicités. Pour jouer sans, Premium les supprime avec un achat unique. Sans abonnement.\n\nAU PROGRAMME\nCartes et réflexion – Solitaire, Sudoku, Mahjong, 2048, Démineur, Block Bloom, Étagère à épices\nJeux de plateau contre le bot – Dames, Reversi, Gomoku, Morpion\nJeux de mots – Mots mêlés, Sauve-mot\nArcade rapide – Serpent, Tireur spatial, Fruits tranchés\n\nBOÎTE DU JOUR\nTrois casse-tête par jour, les mêmes pour tout le monde. Terminez les trois pour gagner le bonus et prolonger votre série.\n\nDE QUOI JOUER LONGTEMPS\n500 niveaux dans Étagère à épices, 200 dans Mahjong et 150 dans Block Bloom.\n\nSANS COMPTE, SANS WI-FI\nOuvrez l'app et jouez. Votre progression reste sur votre téléphone."
+  },
+  "es": {
+   "promo": "43 juegos sin conexión en una app, y todos son gratis: Solitario, Sudoku, Mahjong, Damas y más. Sin Wi-Fi ni cuenta.",
+   "desc": "¿Sin señal en el metro, el autobús o el avión? Minijuegos tiene 43 juegos que funcionan sin internet.\n\nTODOS LOS JUEGOS SON GRATIS\nTodos los juegos están abiertos desde el principio. La app muestra anuncios. Si prefieres jugar sin ellos, Premium los quita con un pago único. Sin suscripción.\n\nQUÉ INCLUYE\nCartas y puzzles – Solitario, Sudoku, Mahjong, 2048, Buscaminas, Block Bloom, Especiero\nJuegos de mesa contra el bot – Damas, Reversi, Gomoku, Gato\nJuegos de palabras – Sopa de letras, Rescate de palabras\nArcade rápido – Serpiente, Tirador espacial, Corta frutas\n\nCAJA DEL DÍA\nTres acertijos al día, los mismos para todos. Completa los tres para ganar el bono y mantener tu racha.\n\nMUCHO POR JUGAR\n500 niveles en Especiero, 200 en Mahjong y 150 en Block Bloom.\n\nSIN CUENTA, SIN WI-FI\nAbre la app y juega. Tu progreso se queda en tu teléfono."
+  },
+  "pt": {
+   "promo": "43 jogos offline em um só app, e todos são grátis: Paciência, Sudoku, Mahjong, Damas e mais. Sem Wi-Fi e sem conta.",
+   "desc": "Sem sinal no metrô, no ônibus ou no avião? Minijogos tem 43 jogos que funcionam sem internet.\n\nTODOS OS JOGOS SÃO GRÁTIS\nTodos os jogos já vêm abertos. O app mostra anúncios. Se preferir jogar sem eles, o Premium remove os anúncios com uma compra única. Sem assinatura.\n\nO QUE TEM DENTRO\nCartas e puzzles – Paciência, Sudoku, Mahjong, 2048, Campo minado, Block Bloom, Prateleira de Temperos\nJogos de tabuleiro contra o bot – Damas, Reversi, Gomoku, Jogo da velha\nJogos de palavras – Caça-palavras, Resgate de palavras\nArcade rápido – Cobrinha, Atirador espacial, Corte de frutas\n\nCAIXA DO DIA\nTrês desafios por dia, iguais para todos. Complete os três para ganhar o bônus e manter sua sequência.\n\nMUITO PARA JOGAR\n500 níveis na Prateleira de Temperos, 200 no Mahjong e 150 no Block Bloom.\n\nSEM CONTA, SEM WI-FI\nAbra o app e jogue. Seu progresso fica no seu celular."
+  },
+  "ja": {
+   "promo": "43のオフラインゲームがひとつに、しかも全部無料。ソリティア、数独、麻雀ソリティア、チェッカーなど。Wi-Fiもアカウントも不要です。",
+   "desc": "電車やバス、飛行機で電波がない？「ミニゲーム」なら、ネットなしで動く43のゲームが遊べます。\n\nすべてのゲームが無料\nどのゲームも最初から遊べます。アプリには広告が表示されます。広告なしで遊びたい方は、Premiumを一度購入すると広告が消えます。サブスクリプションではありません。\n\n収録ゲーム\nカードとパズル – ソリティア、数独、麻雀ソリティア、2048、マインスイーパー、ブロックブルーム、スパイスの棚\nボット対戦のボードゲーム – チェッカー、リバーシ、五目並べ、三目並べ\nワードゲーム（英単語） – ワードサーチ、ワードレスキュー\n気軽なアーケード – スネーク、スペースシューター、フルーツスラッシュ\n\n今日のボックス\n毎日3つ、全員に同じパズルが届きます。3つともクリアするとボーナスがもらえ、連続記録が伸びます。\n\nたっぷり遊べる\nスパイスの棚は500レベル、麻雀ソリティアは200レベル、ブロックブルームは150レベル。\n\nアカウントもWi-Fiも不要\nアプリを開いてすぐに遊べます。進行状況はiPhoneに保存されます。"
+  },
+  "ko": {
+   "promo": "오프라인 게임 43개를 한 앱에서, 모두 무료로. 솔리테어, 스도쿠, 마작, 체커 등. 와이파이도 계정도 필요 없어요.",
+   "desc": "지하철, 버스, 비행기에서 신호가 안 잡히나요? 미니게임에는 인터넷 없이 되는 게임이 43개 있습니다.\n\n모든 게임이 무료\n모든 게임이 처음부터 열려 있습니다. 앱에는 광고가 나옵니다. 광고 없이 즐기고 싶다면 Premium을 한 번만 구매하세요. 구독이 아닙니다.\n\n구성\n카드와 퍼즐 – 솔리테어, 스도쿠, 마작, 2048, 지뢰 찾기, 블록 블룸, 향신료 선반\n봇과 겨루는 보드 게임 – 체커, 리버시, 오목, 틱택토\n단어 게임(영어) – 단어 찾기, 단어 구조대\n가벼운 아케이드 – 스네이크, 스페이스 슈터, 과일 베기\n\n오늘의 상자\n하루 퍼즐 3개, 모두에게 같은 문제입니다. 셋 다 풀면 보너스를 받고 연속 기록이 이어집니다.\n\n오래 즐길 수 있는 분량\n향신료 선반 500레벨, 마작 200레벨, 블록 블룸 150레벨.\n\n계정도 와이파이도 필요 없음\n앱을 열고 바로 플레이하세요. 진행 상황은 휴대폰에 저장됩니다."
+  },
+  "zh": {
+   "promo": "一个应用，43 款离线游戏，全部免费：纸牌接龙、数独、麻将连连看、国际跳棋等。无需 Wi-Fi，无需账号。",
+   "desc": "在地铁、公交或飞机上没信号？“小游戏合集”有 43 款无需联网的游戏。\n\n所有游戏全部免费\n每款游戏从一开始就可以玩。应用内有广告。如果想无广告畅玩，可一次性购买 Premium 移除广告。不是订阅。\n\n游戏内容\n纸牌与益智——纸牌接龙、数独、麻将连连看、2048、扫雷、方块绽放、香料架\n对战机器人的棋类——国际跳棋、黑白棋、五子棋、井字棋\n文字游戏（英文）——单词搜索、单词救援\n轻松街机——贪吃蛇、太空射击、切水果\n\n今日盒子\n每天三道谜题，所有人都一样。全部完成即可获得奖励并延续连胜。\n\n内容丰富\n香料架 500 关，麻将连连看 200 关，方块绽放 150 关。\n\n无需账号，无需 Wi-Fi\n打开就能玩。进度保存在你的手机上。"
+  },
+  "ar": {
+   "promo": "43 لعبة بدون إنترنت في تطبيق واحد، وكلها مجانية: سوليتير وسودوكو وماهجونغ وداما والمزيد. بلا واي فاي وبلا حساب.",
+   "desc": "لا توجد إشارة في القطار أو الحافلة أو الطائرة؟ في «ألعاب صغيرة» 43 لعبة تعمل بدون إنترنت.\n\nجميع الألعاب مجانية\nكل لعبة مفتوحة من البداية. يعرض التطبيق إعلانات. إذا كنت تفضل اللعب بدونها، يزيلها Premium بعملية شراء واحدة. بدون اشتراك.\n\nماذا بالداخل\nورق وألغاز – سوليتير، سودوكو، ماهجونغ، 2048، كاسحة الألغام، بلوك بلوم، رف التوابل\nألعاب لوحية ضد الروبوت – الداما، ريفرسي، غوموكو، إكس أو\nألعاب كلمات (بالإنجليزية) – البحث عن الكلمات، إنقاذ الكلمة\nأركيد سريع – الثعبان، إطلاق النار الفضائي، تقطيع الفواكه\n\nصندوق اليوم\nثلاثة ألغاز يوميًا، نفسها للجميع. أكمل الثلاثة لتحصل على المكافأة وتحافظ على سلسلتك.\n\nالكثير من المستويات\n500 مستوى في رف التوابل و200 في ماهجونغ و150 في بلوك بلوم.\n\nبلا حساب وبلا واي فاي\nافتح التطبيق والعب. يبقى تقدمك محفوظًا على هاتفك."
+  }
+ },
+ "pounce": {
+  "en": {
+   "promo": "Turn your phone into a hunting ground for your cat: 20 games, 12 cat sounds, and no ads during play.",
+   "desc": "Your cat's new favorite game! Pounce Cat Game turns your phone or tablet into a hunting ground: mice, fish, birds, butterflies, lasers and more run, hide and wiggle across the screen, and every pounce is rewarded with a satisfying pop.\n\n• 20 hunting games: mouse, neon bug, shoelace, cockroach, laser, grasshopper, fish, caterpillar, fly, ladybug, bird, lizard, butterfly, spider, feather, yarn ball, firefly, bubbles, frog, autumn leaf\n• 12 cat sounds: meows, purrs, trills and more. Tap to play, loop if you like\n• Choose how many animals appear in each game\n• Session timer so play ends on its own with a gentle fade-out\n• Adjustable touch tolerance, difficulty and game volume\n• Landscape or portrait play\n• Paw-proof exit: tap the top-left icon, then hold the button to leave. Works with Guided Access too\n• Mouse, fish and laser are free, plus a new free game every week. Premium unlocks everything with no ads\n• 10 languages\n\nPlay together with your cat, supervise playtime and keep the device on a stable surface. A screen protector is a good idea!\n\nAds appear in menus and between screens, never during a game."
+  },
+  "tr": {
+   "promo": "Telefonunuzu kediniz için bir av alanına çevirin: 20 oyun, 12 kedi sesi ve oyun sırasında hiç reklam yok.",
+   "desc": "Kedinizin yeni favori oyunu! Pounce Cat Game, telefonunuzu ya da tabletinizi bir av alanına çevirir: fareler, balıklar, kuşlar, kelebekler, lazer ve daha fazlası ekranda koşar, saklanır, kıvrılır; her yakalama tatmin edici bir \"pop\" sesiyle ödüllendirilir.\n\n• 20 av oyunu: fare, neon böcek, ayakkabı bağı, hamam böceği, lazer, çekirge, balık, tırtıl, sinek, uğur böceği, kuş, kertenkele, kelebek, örümcek, tüy, yün yumağı, ateş böceği, baloncuk, kurbağa, yaprak\n• 12 kedi sesi: miyavlar, mırıltılar, cıvıltılar ve daha fazlası. Dokununca çalar, isterseniz döngüde\n• Her oyunda kaç hayvan olacağını siz seçin\n• Süre sayacı: oyun kendiliğinden, yumuşak bir geçişle biter\n• Ayarlanabilir dokunuş toleransı, zorluk ve ses seviyesi\n• Yatay veya dikey oyun\n• Patiye dayanıklı çıkış: sol üstteki simgeye dokunun, sonra düğmeye basılı tutun. Guided Access ile de çalışır\n• Fare, balık ve lazer ücretsiz; her hafta bir Premium oyun da bedava. Premium tüm oyunları reklamsız açar\n• 10 dil\n\nKedinizle birlikte oynayın, oyun sırasında yanında olun ve cihazı sabit bir yüzeyde tutun. Ekran koruyucu iyi bir fikir!\n\nReklamlar menülerde ve ekranlar arasında gösterilir, oyun sırasında asla."
+  },
+  "de": {
+   "promo": "Verwandle dein Handy in ein Jagdrevier für deine Katze: 20 Spiele, 12 Katzenlaute und keine Werbung während des Spiels.",
+   "desc": "Das neue Lieblingsspiel deiner Katze! Pounce Cat Game macht dein Handy oder Tablet zum Jagdrevier: Mäuse, Fische, Vögel, Schmetterlinge, Laser und mehr flitzen, verstecken sich und zappeln über den Bildschirm, und jeder Fang wird mit einem befriedigenden Plopp belohnt.\n\n• 20 Jagdspiele: Maus, Neonkäfer, Schnürsenkel, Kakerlake, Laser, Grashüpfer, Fisch, Raupe, Fliege, Marienkäfer, Vogel, Eidechse, Schmetterling, Spinne, Feder, Wollknäuel, Glühwürmchen, Seifenblasen, Frosch, Herbstblatt\n• 12 Katzenlaute: Miauen, Schnurren, Trillern und mehr. Antippen zum Abspielen, auf Wunsch in Dauerschleife\n• Wähle, wie viele Tiere in jedem Spiel erscheinen\n• Spieldauer-Timer: Das Spiel endet von selbst mit sanftem Ausblenden\n• Einstellbare Berührungstoleranz, Schwierigkeit und Lautstärke\n• Quer- oder Hochformat\n• Pfotensicher beenden: Symbol oben links antippen, dann die Taste gedrückt halten. Funktioniert auch mit Geführtem Zugriff\n• Maus, Fisch und Laser sind gratis, dazu jede Woche ein neues Gratisspiel. Premium schaltet alles ohne Werbung frei\n• 10 Sprachen\n\nSpiele gemeinsam mit deiner Katze, beaufsichtige die Spielzeit und stelle das Gerät auf eine stabile Fläche. Eine Displayschutzfolie ist eine gute Idee!\n\nWerbung erscheint nur in Menüs und zwischen Bildschirmen, nie während eines Spiels."
+  },
+  "fr": {
+   "promo": "Transformez votre téléphone en terrain de chasse pour votre chat : 20 jeux, 12 sons de chat, sans publicité pendant le jeu.",
+   "desc": "Le nouveau jeu préféré de votre chat ! Pounce Cat Game transforme votre téléphone ou tablette en terrain de chasse : souris, poissons, oiseaux, papillons, lasers et bien plus courent, se cachent et se tortillent sur l'écran, et chaque bond est récompensé par un « pop » satisfaisant.\n\n• 20 jeux de chasse : souris, insecte néon, lacet, cafard, laser, sauterelle, poisson, chenille, mouche, coccinelle, oiseau, lézard, papillon, araignée, plume, pelote, luciole, bulles, grenouille, feuille\n• 12 sons de chat : miaulements, ronrons, trilles et plus. Touchez pour jouer, en boucle si vous voulez\n• Choisissez combien d'animaux apparaissent dans chaque jeu\n• Minuteur de séance : le jeu se termine seul avec un fondu doux\n• Tolérance tactile, difficulté et volume réglables\n• Jeu en mode paysage ou portrait\n• Sortie à l'épreuve des pattes : touchez l'icône en haut à gauche, puis maintenez le bouton. Compatible avec l'Accès guidé\n• Souris, poisson et laser sont gratuits, plus un nouveau jeu gratuit chaque semaine. Premium débloque tout, sans pub\n• 10 langues\n\nJouez avec votre chat, surveillez la séance et posez l'appareil sur une surface stable. Un protège-écran est une bonne idée !\n\nLes publicités apparaissent dans les menus et entre les écrans, jamais pendant une partie."
+  },
+  "es": {
+   "promo": "Convierte tu móvil en un coto de caza para tu gato: 20 juegos, 12 sonidos de gato y sin anuncios durante el juego.",
+   "desc": "¡El nuevo juego favorito de tu gato! Pounce Cat Game convierte tu móvil o tableta en un coto de caza: ratones, peces, pájaros, mariposas, láseres y más corren, se esconden y se retuercen por la pantalla, y cada salto se premia con un satisfactorio pop.\n\n• 20 juegos de caza: ratón, bicho de neón, cordón, cucaracha, láser, saltamontes, pez, oruga, mosca, mariquita, pájaro, lagarto, mariposa, araña, pluma, ovillo, luciérnaga, burbujas, rana, hoja\n• 12 sonidos de gato: maullidos, ronroneos, trinos y más. Toca para reproducir, en bucle si quieres\n• Elige cuántos animales aparecen en cada juego\n• Temporizador de sesión: el juego termina solo con un suave fundido\n• Tolerancia táctil, dificultad y volumen ajustables\n• Juega en horizontal o vertical\n• Salida a prueba de patas: toca el icono de arriba a la izquierda y mantén pulsado el botón. También con Acceso guiado\n• Ratón, pez y láser son gratis, y cada semana un juego nuevo gratis. Premium lo desbloquea todo sin anuncios\n• 10 idiomas\n\nJuega junto a tu gato, supervisa el tiempo de juego y deja el dispositivo sobre una superficie estable. ¡Un protector de pantalla es buena idea!\n\nLos anuncios aparecen en los menús y entre pantallas, nunca durante una partida."
+  },
+  "pt": {
+   "promo": "Transforme seu celular em um campo de caça para o seu gato: 20 jogos, 12 sons de gato e sem anúncios durante o jogo.",
+   "desc": "O novo jogo favorito do seu gato! O Pounce Cat Game transforma seu celular ou tablet em um campo de caça: ratos, peixes, pássaros, borboletas, lasers e mais correm, se escondem e se remexem pela tela, e cada bote é recompensado com um \"pop\" satisfatório.\n\n• 20 jogos de caça: rato, inseto neon, cadarço, barata, laser, gafanhoto, peixe, lagarta, mosca, joaninha, pássaro, lagarto, borboleta, aranha, pena, novelo, vaga-lume, bolhas, sapo, folha\n• 12 sons de gato: miados, ronronados, trinados e mais. Toque para tocar, em loop se quiser\n• Escolha quantos animais aparecem em cada jogo\n• Timer de sessão: o jogo termina sozinho com um suave desvanecer\n• Tolerância de toque, dificuldade e volume ajustáveis\n• Jogue na horizontal ou na vertical\n• Saída à prova de patas: toque no ícone no canto superior esquerdo e segure o botão. Funciona com Acesso Guiado\n• Rato, peixe e laser são grátis, e toda semana um novo jogo grátis. O Premium libera tudo sem anúncios\n• 10 idiomas\n\nBrinque junto com seu gato, supervisione o tempo de jogo e deixe o aparelho em uma superfície estável. Uma película de tela é uma boa ideia!\n\nOs anúncios aparecem nos menus e entre telas, nunca durante o jogo."
+  },
+  "ja": {
+   "promo": "スマホをネコの狩り場に：20種類のゲームと12種類のネコの声。プレイ中は広告が出ません。",
+   "desc": "ネコの新しいお気に入りゲーム！Pounce Cat Game は、スマホやタブレットを狩り場に変えます。ネズミ、魚、鳥、蝶、レーザーなどが画面を駆け回り、隠れ、くねくね動き、つかまえるたびに心地よい「ポッ」という音でごほうびを。\n\n• 20種類のハンティングゲーム：ネズミ、ネオンバグ、靴ひも、ゴキブリ、レーザー、バッタ、魚、イモムシ、ハエ、テントウムシ、鳥、トカゲ、蝶、クモ、羽、毛糸玉、ホタル、シャボン玉、カエル、落ち葉\n• 12種類のネコの声：鳴き声、ゴロゴロ、トリルなど。タップで再生、ループも可能\n• ゲームごとに出現する動物の数を選べます\n• タイマーでプレイが自動的にやさしくフェードアウトして終了\n• タッチの許容範囲、難しさ、音量を調整可能\n• 横向き・縦向きに対応\n• 肉球対策の終了：左上のアイコンをタップし、ボタンを長押しして終了。ガイドアクセスにも対応\n• ネズミ・魚・レーザーは無料。さらに毎週1つのゲームが無料に。Premiumなら全ゲームが広告なしで遊べます\n• 10言語に対応\n\nネコと一緒に遊び、プレイ時間を見守り、端末は安定した場所に置いてください。画面保護フィルムもおすすめです。\n\n広告はメニューや画面の切り替え時のみ表示され、ゲーム中には表示されません。"
+  },
+  "ko": {
+   "promo": "휴대폰을 고양이의 사냥터로 바꿔 보세요. 20가지 게임, 12가지 고양이 소리, 플레이 중 광고 없음.",
+   "desc": "고양이의 새로운 최애 게임! Pounce Cat Game은 휴대폰이나 태블릿을 사냥터로 바꿔 줍니다. 쥐, 물고기, 새, 나비, 레이저 등이 화면을 뛰어다니고 숨고 꿈틀거리며, 잡을 때마다 기분 좋은 '뽁' 소리로 보상해 줍니다.\n\n• 20가지 사냥 게임: 쥐, 네온 벌레, 신발끈, 바퀴벌레, 레이저, 메뚜기, 물고기, 애벌레, 파리, 무당벌레, 새, 도마뱀, 나비, 거미, 깃털, 털실 공, 반딧불이, 비눗방울, 개구리, 낙엽\n• 12가지 고양이 소리: 야옹, 그르렁, 트릴 등. 탭하면 재생되고 반복도 가능\n• 게임마다 나오는 동물 수를 선택\n• 타이머로 게임이 부드럽게 페이드아웃되며 자동 종료\n• 터치 허용 범위, 난이도, 게임 볼륨 조절 가능\n• 가로 또는 세로 모드\n• 발로 눌러도 안전한 종료: 왼쪽 위 아이콘을 탭한 뒤 버튼을 길게 누르세요. 사용법 유도 접근과도 함께 사용 가능\n• 쥐, 물고기, 레이저는 무료이며 매주 새 무료 게임이 열려요. Premium은 광고 없이 모든 것을 엽니다\n• 10개 언어 지원\n\n고양이와 함께 놀고, 놀이 시간을 지켜보며, 기기는 안정된 곳에 두세요. 화면 보호 필름을 권장합니다!\n\n광고는 메뉴와 화면 사이에만 표시되며 게임 중에는 절대 표시되지 않습니다."
+  },
+  "zh": {
+   "promo": "把手机变成猫咪的狩猎场：20 款游戏、12 种猫咪声音，游戏过程中没有广告。",
+   "desc": "猫咪的新宠游戏！Pounce Cat Game 把手机或平板变成猎场：老鼠、鱼、小鸟、蝴蝶、激光点等在屏幕上奔跑、躲藏、扭动，每次扑到都会伴随清脆的“啵”声作为奖励。\n\n• 20 款捕猎游戏：老鼠、霓虹甲虫、鞋带、蟑螂、激光、蚱蜢、鱼、毛毛虫、苍蝇、瓢虫、小鸟、蜥蜴、蝴蝶、蜘蛛、羽毛、毛线球、萤火虫、泡泡、青蛙、落叶\n• 12 种猫咪声音：喵喵声、呼噜声、颤音等，点按即可播放，还可循环\n• 每个游戏可自选出现的动物数量\n• 计时器让游戏自动结束，并带有柔和渐隐\n• 可调节的触摸容差、难度和游戏音量\n• 支持横屏或竖屏\n• 防猫爪退出：轻点左上角图标，再长按按钮即可离开，也支持“引导式访问”\n• 老鼠、小鱼和激光免费，每周还有一款免费游戏。Premium 解锁全部内容且无广告\n• 支持 10 种语言\n\n请陪着猫咪一起玩，留意游戏时间，并将设备放在稳定的表面上。建议贴上屏幕保护膜！\n\n广告只出现在菜单和页面切换之间，游戏进行中绝不出现。"
+  },
+  "ar": {
+   "promo": "حوّل هاتفك إلى ساحة صيد لقطتك: 20 لعبة و12 صوت قطط ولا إعلانات أثناء اللعب.",
+   "desc": "لعبة قطتك المفضلة الجديدة! يحوّل Pounce Cat Game هاتفك أو جهازك اللوحي إلى ساحة صيد: فئران وأسماك وطيور وفراشات وليزر والمزيد تركض وتختبئ وتتلوّى على الشاشة، وكل قفزة تُكافأ بصوت «بوب» ممتع.\n\n• 20 لعبة صيد: فأر، خنفساء نيون، رباط حذاء، صرصور، ليزر، جندب، سمكة، يرقة، ذبابة، دعسوقة، طائر، سحلية، فراشة، عنكبوت، ريشة، كرة صوف، يراعة، فقاعات، ضفدع، ورقة خريف\n• 12 صوت قطط: مواء وخرخرة وتغريد وغيرها. المس للتشغيل، ويمكنك التكرار\n• اختر عدد الحيوانات في كل لعبة\n• مؤقّت للجلسة لتنتهي اللعبة تلقائيًا مع تلاشٍ لطيف\n• قابلية ضبط حساسية اللمس والصعوبة ومستوى الصوت\n• اللعب بالوضع الأفقي أو العمودي\n• خروج آمن من المخالب: المس الأيقونة أعلى اليسار، ثم اضغط مطولًا على الزر. يعمل أيضًا مع الوصول الموجَّه\n• الفأر والسمكة والليزر مجانية، ولعبة جديدة مجانية كل أسبوع. يفتح Premium كل شيء بلا إعلانات\n• 10 لغات\n\nالعب مع قطتك، وراقب وقت اللعب، وضع الجهاز على سطح ثابت. يُفضَّل استخدام واقي للشاشة!\n\nتظهر الإعلانات في القوائم وبين الشاشات فقط، ولا تظهر أبدًا أثناء اللعب."
+  }
+ },
+ "pixnora": {
+  "en": {
+   "name": "Pixnora: Photo Cleaner",
+   "promo": "Swipe left to delete, right to keep. Find your largest videos and similar shots, and free up space in minutes. Everything stays on your iPhone.",
+   "desc": "Free up iPhone storage in minutes, one swipe at a time.\n\nPixnora shows your photos and videos one by one. Swipe left to delete, swipe right to keep. Nothing is deleted until you review your picks and confirm, and deleted items stay in Recently Deleted for 30 days.\n\nSWIPE THROUGH YOUR LIBRARY\n• Quick Clean, Last 30 Days, Screenshots, Videos and Shuffle\n• Full-screen cards, one decision per second\n• Watch a video before you decide\n• Undo any swipe and pick up where you left off\n\nFIND WHAT TAKES UP SPACE (PRO)\n• Largest Videos: your biggest videos first, with the size on every card\n• Similar Photos: bursts, retakes and near-duplicates grouped together. We pick the best shot, you compare them full screen and keep what you like\n• By Month: clean your library one month at a time and see your progress\n\nPRIVATE BY DESIGN\nYour photos never leave your iPhone. No accounts, no uploads. Everything, including similar-photo detection, runs on your device.\n\nPIXNORA PRO\nThe free plan has no delete limit and shows ads. Pro unlocks Similar Photos, Largest Videos and By Month, and removes all ads. Choose yearly (with a 3-day free trial for eligible new subscribers), weekly, or a one-time lifetime purchase. Payment is charged to your Apple Account when you confirm. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in your Apple Account settings."
+  },
+  "tr": {
+   "name": "Pixnora: Fotoğraf Temizleyici",
+   "promo": "Silmek için sola, tutmak için sağa kaydır. En büyük videolarını ve benzer fotoğraflarını bul, dakikalar içinde yer aç. Her şey iPhone'unda kalır.",
+   "desc": "iPhone'unda dakikalar içinde yer aç, her seferinde tek bir kaydırmayla.\n\nPixnora fotoğraflarını ve videolarını tek tek gösterir. Silmek için sola, tutmak için sağa kaydır. Sen seçimlerini gözden geçirip onaylamadan hiçbir şey silinmez; silinenler 30 gün boyunca Son Silinenler'de durur.\n\nARŞİVİNDE KAYDIRARAK İLERLE\n• Hızlı Temizlik, Son 30 Gün, Ekran Görüntüleri, Videolar ve Karışık\n• Tam ekran kartlar, saniyede bir karar\n• Karar vermeden önce videoyu izle\n• Her kaydırmayı geri al, kaldığın yerden devam et\n\nYERİNİ NE YİYOR, BUL (PRO)\n• En Büyük Videolar: en büyük videoların önce gelir, her kartta boyutu yazar\n• Benzer Fotoğraflar: seri çekimler, tekrar çekilen kareler ve neredeyse aynı fotoğraflar gruplanır. En iyi kareyi biz seçeriz, sen tam ekranda karşılaştırıp istediğini tutarsın\n• Aylara Göre: arşivini ay ay temizle, ilerlemeni gör\n\nGİZLİLİK ÖNCELİKLİ\nFotoğrafların iPhone'undan hiç çıkmaz. Hesap yok, yükleme yok. Benzer fotoğraf tespiti dahil her şey cihazında çalışır.\n\nPIXNORA PRO\nÜcretsiz planda silme sınırı yoktur, reklam gösterilir. Pro; Benzer Fotoğraflar, En Büyük Videolar ve Aylara Göre araçlarını açar ve tüm reklamları kaldırır. Yıllık (uygun yeni abonelere 3 gün ücretsiz deneme), haftalık ya da tek seferlik ömür boyu seçeneklerinden birini seç. Ödeme, onayladığında Apple Hesabından alınır. Abonelikler, dönem bitmeden en az 24 saat önce iptal edilmezse otomatik yenilenir. Apple Hesabı ayarlarından istediğin zaman yönetebilir ya da iptal edebilirsin."
+  },
+  "de": {
+   "name": "Pixnora: Fotos aufräumen",
+   "promo": "Nach links wischen zum Löschen, nach rechts zum Behalten. Finde deine größten Videos und ähnliche Fotos. Alles bleibt auf deinem iPhone.",
+   "desc": "Schaffe in wenigen Minuten Platz auf deinem iPhone, eine Wischgeste nach der anderen.\n\nPixnora zeigt dir deine Fotos und Videos einzeln. Nach links wischen zum Löschen, nach rechts zum Behalten. Gelöscht wird erst, wenn du deine Auswahl geprüft und bestätigt hast, und gelöschte Objekte bleiben 30 Tage in „Zuletzt gelöscht“.\n\nWISCHE DICH DURCH DEINE MEDIATHEK\n• Schnell aufräumen, Letzte 30 Tage, Bildschirmfotos, Videos und Zufällig\n• Karten im Vollbild, eine Entscheidung pro Sekunde\n• Sieh dir ein Video an, bevor du entscheidest\n• Mach jede Wischgeste rückgängig und mach dort weiter, wo du aufgehört hast\n\nFINDE, WAS PLATZ BELEGT (PRO)\n• Größte Videos: deine größten Videos zuerst, mit der Größe auf jeder Karte\n• Ähnliche Fotos: Serienaufnahmen, Wiederholungen und Fast-Duplikate werden gruppiert. Wir wählen das beste Foto, du vergleichst im Vollbild und behältst, was dir gefällt\n• Nach Monat: räume deine Mediathek Monat für Monat auf und sieh deinen Fortschritt\n\nDATENSCHUTZ VON ANFANG AN\nDeine Fotos verlassen nie dein iPhone. Kein Konto, kein Upload. Alles, auch die Erkennung ähnlicher Fotos, läuft auf deinem Gerät.\n\nPIXNORA PRO\nDie Gratisversion hat kein Löschlimit und zeigt Werbung. Pro schaltet Ähnliche Fotos, Größte Videos und Nach Monat frei und entfernt alle Werbung. Wähle jährlich (mit 3 Tagen gratis für berechtigte Neuabonnenten), wöchentlich oder einen einmaligen Kauf auf Lebenszeit. Die Zahlung wird bei Bestätigung über deinen Apple Account abgerechnet. Abos verlängern sich automatisch, wenn sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden. Verwalte oder kündige sie jederzeit in den Einstellungen deines Apple Accounts."
+  },
+  "fr": {
+   "name": "Pixnora : Nettoyeur Photo",
+   "promo": "Glissez à gauche pour supprimer, à droite pour garder. Trouvez vos vidéos les plus lourdes et vos photos similaires. Tout reste sur votre iPhone.",
+   "desc": "Libérez de l'espace sur votre iPhone en quelques minutes, un geste à la fois.\n\nPixnora vous montre vos photos et vidéos une par une. Glissez à gauche pour supprimer, à droite pour garder. Rien n'est supprimé tant que vous n'avez pas vérifié votre sélection et confirmé, et les éléments supprimés restent 30 jours dans Supprimés récemment.\n\nPARCOUREZ VOTRE PHOTOTHÈQUE\n• Nettoyage rapide, 30 derniers jours, Captures d'écran, Vidéos et Aléatoire\n• Cartes en plein écran, une décision par seconde\n• Regardez une vidéo avant de décider\n• Annulez n'importe quel geste et reprenez là où vous en étiez\n\nTROUVEZ CE QUI PREND DE LA PLACE (PRO)\n• Vidéos les plus lourdes : vos plus grosses vidéos d'abord, avec la taille sur chaque carte\n• Photos similaires : rafales, reprises et quasi-doublons regroupés. Nous choisissons la meilleure photo, vous comparez en plein écran et gardez celle que vous préférez\n• Par mois : nettoyez votre photothèque mois par mois et suivez votre progression\n\nLA CONFIDENTIALITÉ AVANT TOUT\nVos photos ne quittent jamais votre iPhone. Pas de compte, pas d'envoi. Tout, y compris la détection des photos similaires, fonctionne sur votre appareil.\n\nPIXNORA PRO\nLa version gratuite n'a aucune limite de suppression et affiche des publicités. Pro débloque Photos similaires, Vidéos les plus lourdes et Par mois, et supprime toutes les publicités. Choisissez l'abonnement annuel (avec 3 jours d'essai gratuit pour les nouveaux abonnés éligibles), hebdomadaire, ou un achat unique à vie. Le paiement est débité de votre compte Apple lors de la confirmation. Les abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Gérez ou résiliez à tout moment dans les réglages de votre compte Apple."
+  },
+  "es": {
+   "name": "Pixnora: Limpiador de Fotos",
+   "promo": "Desliza a la izquierda para borrar y a la derecha para conservar. Encuentra tus videos más grandes y fotos similares. Todo se queda en tu iPhone.",
+   "desc": "Libera espacio en tu iPhone en minutos, con un solo gesto cada vez.\n\nPixnora te muestra tus fotos y videos uno a uno. Desliza a la izquierda para borrar y a la derecha para conservar. No se borra nada hasta que revisas tu selección y confirmas, y lo borrado se queda 30 días en Eliminado.\n\nRECORRE TU FOTOTECA\n• Limpieza rápida, Últimos 30 días, Capturas de pantalla, Vídeos y Aleatorio\n• Tarjetas a pantalla completa, una decisión por segundo\n• Mira un video antes de decidir\n• Deshaz cualquier gesto y sigue donde lo dejaste\n\nENCUENTRA LO QUE OCUPA ESPACIO (PRO)\n• Videos más grandes: primero tus videos más pesados, con el tamaño en cada tarjeta\n• Fotos similares: ráfagas, repeticiones y casi duplicados agrupados. Elegimos la mejor toma; tú las comparas a pantalla completa y te quedas con la que quieras\n• Por mes: limpia tu fototeca mes a mes y mira tu progreso\n\nPRIVADO POR DISEÑO\nTus fotos nunca salen de tu iPhone. Sin cuentas ni subidas. Todo, incluida la detección de fotos similares, funciona en tu dispositivo.\n\nPIXNORA PRO\nEl plan gratuito no tiene límite de borrado e incluye anuncios. Pro desbloquea Fotos similares, Videos más grandes y Por mes, y elimina todos los anuncios. Elige anual (con 3 días de prueba gratis para nuevos suscriptores que cumplan los requisitos), semanal o un pago único de por vida. El pago se carga a tu Cuenta de Apple al confirmar. Las suscripciones se renuevan automáticamente salvo que se cancelen al menos 24 horas antes del final del periodo actual. Gestiona o cancela cuando quieras en los ajustes de tu Cuenta de Apple."
+  },
+  "pt": {
+   "name": "Pixnora: Limpeza de Fotos",
+   "promo": "Deslize para a esquerda para apagar e para a direita para manter. Encontre seus maiores vídeos e fotos semelhantes. Tudo fica no seu iPhone.",
+   "desc": "Libere espaço no seu iPhone em minutos, um gesto de cada vez.\n\nO Pixnora mostra suas fotos e vídeos um por um. Deslize para a esquerda para apagar e para a direita para manter. Nada é apagado até você revisar suas escolhas e confirmar, e os itens apagados ficam 30 dias em Apagados.\n\nPERCORRA SUA FOTOTECA\n• Limpeza rápida, Últimos 30 dias, Capturas de tela, Vídeos e Aleatório\n• Cartões em tela cheia, uma decisão por segundo\n• Assista a um vídeo antes de decidir\n• Desfaça qualquer gesto e continue de onde parou\n\nENCONTRE O QUE OCUPA ESPAÇO (PRO)\n• Maiores vídeos: seus vídeos mais pesados primeiro, com o tamanho em cada cartão\n• Fotos semelhantes: sequências, repetições e quase duplicatas agrupadas. Escolhemos a melhor foto; você compara em tela cheia e fica com a que quiser\n• Por mês: limpe sua fototeca mês a mês e acompanhe seu progresso\n\nPRIVADO POR PADRÃO\nSuas fotos nunca saem do seu iPhone. Sem contas, sem uploads. Tudo, inclusive a detecção de fotos semelhantes, roda no seu dispositivo.\n\nPIXNORA PRO\nO plano gratuito não tem limite de exclusão e exibe anúncios. O Pro desbloqueia Fotos semelhantes, Maiores vídeos e Por mês, e remove todos os anúncios. Escolha anual (com 3 dias de teste grátis para novos assinantes elegíveis), semanal ou uma compra vitalícia única. O pagamento é cobrado na sua Conta Apple ao confirmar. As assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual. Gerencie ou cancele quando quiser nos ajustes da sua Conta Apple."
+  },
+  "ja": {
+   "name": "Pixnora: 写真整理",
+   "promo": "左にスワイプで削除、右にスワイプで残す。サイズの大きいビデオや似ている写真を見つけて、数分で空き容量を確保。写真はすべてiPhoneの中に残ります。",
+   "desc": "スワイプひとつで、iPhoneの空き容量を数分で確保。\n\nPixnoraは写真とビデオを1枚ずつ表示します。左にスワイプで削除、右にスワイプで残す。選んだ項目を確認して承認するまで何も削除されず、削除した項目は30日間「最近削除した項目」に残ります。\n\nライブラリをスワイプで整理\n• クイック整理、過去30日間、スクリーンショット、ビデオ、シャッフル\n• 全画面のカードで、1秒にひとつ判断\n• 判断する前にビデオを再生\n• どのスワイプも取り消せて、続きから再開\n\n容量を使っているものを見つける（PRO）\n• サイズの大きいビデオ：大きいビデオから順に表示し、各カードにサイズを表示\n• 似ている写真：連写、撮り直し、ほぼ同じ写真をグループ化。ベストショットを自動で選び、全画面で比べて好きなものを残せます\n• 月別：ライブラリを1か月ずつ整理して、進み具合を確認\n\nプライバシーを最優先\n写真がiPhoneの外に出ることはありません。アカウント不要、アップロードなし。似ている写真の検出も含め、すべてデバイス上で動作します。\n\nPIXNORA PRO\n無料プランは削除数の制限がなく、広告が表示されます。Proでは「似ている写真」「サイズの大きいビデオ」「月別」が使えるようになり、広告がすべて消えます。年額（対象となる新規登録者は3日間無料トライアル付き）、週額、または買い切りから選べます。お支払いは購入確定時にApple Accountに請求されます。サブスクリプションは、現在の期間が終わる24時間前までに解約しない限り自動更新されます。Apple Accountの設定からいつでも管理・解約できます。"
+  },
+  "ko": {
+   "name": "Pixnora: 사진 정리",
+   "promo": "왼쪽으로 스와이프하면 삭제, 오른쪽이면 보관. 용량이 큰 동영상과 비슷한 사진을 찾아 몇 분 만에 공간을 확보하세요. 모든 사진은 iPhone 안에 그대로 있습니다.",
+   "desc": "스와이프 한 번으로, 몇 분 만에 iPhone 저장 공간을 확보하세요.\n\nPixnora는 사진과 동영상을 한 장씩 보여줍니다. 왼쪽으로 스와이프하면 삭제, 오른쪽으로 스와이프하면 보관. 선택한 항목을 검토하고 확인하기 전에는 아무것도 삭제되지 않으며, 삭제한 항목은 30일 동안 '최근 삭제된 항목'에 남아 있습니다.\n\n스와이프로 보관함 정리\n• 빠른 정리, 최근 30일, 스크린샷, 비디오, 무작위\n• 전체 화면 카드로 1초에 하나씩 결정\n• 결정하기 전에 동영상 재생\n• 모든 스와이프를 되돌리고, 멈춘 곳에서 이어서 정리\n\n공간을 차지하는 항목 찾기 (PRO)\n• 용량이 큰 동영상: 가장 큰 동영상부터, 카드마다 크기 표시\n• 비슷한 사진: 연사, 다시 찍은 사진, 거의 같은 사진을 묶어 보여줍니다. 가장 좋은 사진을 골라 드리고, 전체 화면으로 비교해 원하는 사진을 남길 수 있습니다\n• 월별: 보관함을 한 달씩 정리하고 진행 상황 확인\n\n처음부터 개인정보 보호\n사진은 절대 iPhone 밖으로 나가지 않습니다. 계정도, 업로드도 없습니다. 비슷한 사진 감지를 포함한 모든 기능이 기기에서 실행됩니다.\n\nPIXNORA PRO\n무료 플랜은 삭제 횟수 제한이 없으며 광고가 표시됩니다. Pro는 비슷한 사진, 용량이 큰 동영상, 월별 기능을 열어 주고 모든 광고를 없앱니다. 연간(자격이 되는 신규 구독자는 3일 무료 체험), 주간 또는 평생 1회 구매 중에서 선택하세요. 결제는 구매 확인 시 Apple 계정으로 청구됩니다. 구독은 현재 기간이 끝나기 최소 24시간 전에 취소하지 않으면 자동으로 갱신됩니다. Apple 계정 설정에서 언제든지 관리하거나 취소할 수 있습니다."
+  },
+  "zh": {
+   "name": "Pixnora：照片清理",
+   "promo": "向左滑动删除，向右滑动保留。找出最大的视频和相似照片，几分钟就能释放空间。所有照片都留在你的 iPhone 上。",
+   "desc": "一次滑动，几分钟释放 iPhone 存储空间。\n\nPixnora 会逐张展示你的照片和视频。向左滑动删除，向右滑动保留。在你检查并确认所选内容之前，不会删除任何东西；删除的项目会在“最近删除”中保留 30 天。\n\n滑动浏览你的图库\n• 快速清理、最近 30 天、截屏、视频和随机\n• 全屏卡片，一秒做一个决定\n• 决定之前先播放视频\n• 任何一次滑动都能撤销，随时从上次的位置继续\n\n找出占用空间的内容（PRO）\n• 最大的视频：最大的视频优先显示，每张卡片都标出大小\n• 相似照片：连拍、重拍和几乎相同的照片会归为一组。我们帮你选出最佳一张，你可以全屏对比，保留喜欢的\n• 按月份：一个月一个月地清理图库，随时查看进度\n\n隐私优先\n你的照片永远不会离开 iPhone。无需账户，不会上传。包括相似照片识别在内，一切都在你的设备上运行。\n\nPIXNORA PRO\n免费版没有删除数量限制，并会显示广告。Pro 解锁相似照片、最大的视频和按月份，并移除所有广告。可选择按年订阅（符合条件的新订阅者享 3 天免费试用）、按周订阅或一次性买断。确认购买时将通过你的 Apple 账户付款。订阅会自动续期，除非在当前周期结束前至少 24 小时取消。你可以随时在 Apple 账户设置中管理或取消订阅。"
+  }
+ }
+}
